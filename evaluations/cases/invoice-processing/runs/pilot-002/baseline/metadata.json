@@ -175,6 +175,7 @@
     }
   },
   "experiment_id": "pilot-002",
+  "git_revision": null,
   "infrastructure_failures": [
     "Pre-launch runtime/cache/mount/TLS failures recorded in setup notes and preflight evidence",
     "Initial independent adapter init ordering failed both; identical infrastructure repair, assertions unchanged",
@@ -207,6 +208,7 @@
     "Gradle mailbox transport replaced unsupported Unix socket without broader tool networking",
     "Original launch certificate manually assembled from audited evidence; automated certify command added after delivery"
   ],
+  "raw_delivery_archive_sha256": "5c2547dda48dcab468d68b1384e481596d4a24eae76ede31764c292b740dc2b4",
   "reasoning_effort": "low",
   "resource_metrics_note": "Diagnostic/reviewer/coordinator usage excluded; cumulative native CLI usage retained unchanged.",
   "returncode": 0,

@@ -80,6 +80,8 @@
   },
   "frozen_manifest": "frozen/manifest.json",
   "frozen_manifest_sha256": "1d7cbd595450d875d045f4af09da0172b29e89a40415124c90cd1468a4b3e77b",
+  "git_revision": null,
+  "git_revision_note": "git rev-parse --verify HEAD reports no revision. The index contains staged additions; it was not modified by the coordinator. Delivery file manifests supply preservation evidence.",
   "implementation_modifications_after_delivery": false,
   "implementations_completed": 2,
   "implementations_started": 2,
@@ -91,6 +93,7 @@
     "source_only": true,
     "workspace_unchanged": true
   },
+  "infrastructure_failures_transcript_limit": "Early failed diagnostics summarized in setup notes; not every failed diagnostic transcript retained before successful pre-subject diagnostic.",
   "infrastructure_notes": "setup-notes.md",
   "isolation_certified": true,
   "isolation_evidence": "container-preflight-20261220T110536Z.json",
