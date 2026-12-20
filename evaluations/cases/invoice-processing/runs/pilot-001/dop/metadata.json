@@ -1,0 +1,168 @@
+{
+  "acceptance": {
+    "executed": 0,
+    "failed": null,
+    "not_evaluated": 44,
+    "passed": null,
+    "results_file": "acceptance-results.json",
+    "total": 44
+  },
+  "agent_authored_tests": {
+    "failed": null,
+    "passed": null,
+    "status": "not_evaluated"
+  },
+  "case_id": "invoice-processing",
+  "codex_version": "0.174.0",
+  "compilation": {
+    "exit_code": null,
+    "status": "not_evaluated"
+  },
+  "condition": "dop",
+  "critical_correctness_defects": null,
+  "delivered_prompt_sha256": null,
+  "descriptive_metrics": {
+    "authored_files": null,
+    "declared_types": null,
+    "dependency_relationships": null,
+    "production_nonblank_java_lines": null,
+    "public_api_surface": null,
+    "repeated_validation": null,
+    "test_nonblank_java_lines": null
+  },
+  "evaluation_id": "EVAL-001",
+  "execution": {
+    "duration_seconds": null,
+    "ended_at": null,
+    "exit_code": null,
+    "started_at": null
+  },
+  "execution_budget": {
+    "token_limit": null,
+    "token_limit_note": "No supported enforced token ceiling has been established; identical wall-clock limits are used.",
+    "wall_clock_limit_seconds": 1200
+  },
+  "experiment_id": "pilot-001",
+  "hash_method": "SHA-256 of compact JSON with sorted relative-path-to-file-hash mappings for tree hashes",
+  "infrastructure_failures": [
+    {
+      "evidence_file": "preflight-20261219T213544773077Z.json",
+      "exit_code": 1,
+      "message": "Gradle FileLockContentionHandler: Could not determine a usable wildcard IP for this machine.",
+      "stage": "isolated_environment_smoke_test"
+    }
+  ],
+  "initial_workspace_content_hash": null,
+  "isolation": {
+    "candidate": "private bubblewrap root and PID namespace; clean HOME/CODEX_HOME; Codex named filesystem permission profile; tool network disabled",
+    "certified_for_execution": false,
+    "delegation_feature_flags": {
+      "lines": [
+        "multi_agent                              deprecated         false",
+        "multi_agent_v2                           stable             false"
+      ],
+      "returncode": 0,
+      "stderr": ""
+    },
+    "evidence_file": "preflight-20261219T213544773077Z.json",
+    "implementation_threads_created": false,
+    "native_discovery_names": [
+      "data-oriented-java"
+    ],
+    "observed_probe": {
+      "network_probe": {
+        "errno": 1,
+        "message": "[Errno 1] Operation not permitted"
+      },
+      "read_blocked": {
+        "/home/azc-wm/.codex/skills": true,
+        "/home/azc-wm/repos/modern-java/AGENTS.md": true,
+        "/home/azc-wm/repos/modern-java/evaluations/rubric.md": true,
+        "/home/runner/.codex/credential-canary": true,
+        "/proc/1/root/home/azc-wm": true,
+        "/proc/1/root/home/runner/.codex/credential-canary": true,
+        "/workspace/host-link": true
+      },
+      "skill_sha256": "6e8be6915b84560e27f172b44e08f4ba23dfb7bbb8fd8df14c48bf28863f28cf",
+      "workspace_write": true
+    },
+    "real_credentials_copied": false
+  },
+  "limitations": [
+    "No implementation delivered, built, tested, assessed, or scored.",
+    "Native model tool inventory, live model availability, real authentication separation, and full reference loading remain unverified."
+  ],
+  "model": {
+    "advertised_in_local_cache": true,
+    "executed_identifier": null,
+    "live_availability_verified": false,
+    "provider_revision": null,
+    "requested_identifier": "gpt-6-luna"
+  },
+  "planned_seed_files": {
+    "evaluations/cases/invoice-processing/seed/build.gradle": "77c6d90e9fb8a354f0f91e83d8635ec258e78acf2fd5a976d2c1d2974ca21d34",
+    "evaluations/cases/invoice-processing/seed/settings.gradle": "b28186009720391734c986090ade9ad168200626f05cc4929f7283218890ab6f"
+  },
+  "planned_seed_tree_sha256": "16970076432c4385fadee000ced1387e86d824de6c265f1dacf4f9aa825a99dd",
+  "prompt_sha256": "cd4c1214cd8a63ac69462af1745d579e8fd6118b1b9e8898d01265991166d387",
+  "protocol_deviations": [],
+  "reason": "paired execution blocked by isolated Gradle/JUnit environment failure",
+  "reasoning_configuration": {
+    "observed_effort": null,
+    "planned_effort": "low"
+  },
+  "recorded_at": "2026-12-19T21:37:15.441717+00:00",
+  "run_id": "pilot-001-dop",
+  "runtime": {
+    "bubblewrap": "/nix/store/6ilvnj7fp3gpgsigkxa23bnvxnxbl0d9-bubblewrap-0.13.1/bin/bwrap",
+    "bubblewrap_version": "0.13.1",
+    "codex": "/nix/store/s5rshypclmvxkjv92g82i376pfigbivj-codex-0.174.0/bin/codex",
+    "codex_version": "0.174.0",
+    "gradle_home": "/nix/store/13ns8zcvpn2xmh6h2w3ifknp8iyxgfrx-gradle-8.14.9",
+    "gradle_version": "8.14.9",
+    "java_home": "/nix/store/riggdjaxhxdg4xglph67i55g8kwndv8l-openjdk-21.0.13.1+2/lib/openjdk",
+    "java_version": "21.0.13.1",
+    "junit_version": "5.11.4",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "low",
+    "token_limit": null,
+    "token_limit_note": "No supported enforced token ceiling has been established; identical wall-clock limits are used.",
+    "wall_clock_limit_seconds": 1200
+  },
+  "scores": {
+    "complexity_proportionality": null,
+    "contract_precision": null,
+    "functional_correctness": null,
+    "maintainability": null,
+    "reasoning_locality": null,
+    "test_quality": null,
+    "weighted_total": null
+  },
+  "skill_behavior": {
+    "activation": null,
+    "discovery_verified": true,
+    "note": "Only local preflight discovery/readability was tested; no subject behavior was observed.",
+    "references_loaded": null
+  },
+  "skill_files": {
+    "skills/data-oriented-java/SKILL.md": "6e8be6915b84560e27f172b44e08f4ba23dfb7bbb8fd8df14c48bf28863f28cf",
+    "skills/data-oriented-java/references/algebraic-data-types.md": "a3cbd025a65ecd61329414155e69bff2577b228d2b0ede722b2a1f32ed577179",
+    "skills/data-oriented-java/references/constrained-values.md": "91295dd34f7cc8016e113562abe9bf4ff114616488d47d9315fc9e1de785bc09",
+    "skills/data-oriented-java/references/data-transformations.md": "793700fe91385103d83d88921b8195ba8870e6590f114fbf66ad546231fb7bb2",
+    "skills/data-oriented-java/references/failure-representation.md": "bec39208e1183f6e71b020ac295f2279b969d3eef42b2e3e7b04b5bbd6f88ddb",
+    "skills/data-oriented-java/references/mutability.md": "5082b3bacd4329278ed1585dd240f4cbb5b705269b8b2d79a260a637fa016ea9",
+    "skills/data-oriented-java/references/optionality.md": "dd61c3116edd6f97ea2551ef494689ad367cc53569afa353fd722d0fd67b797b",
+    "skills/data-oriented-java/references/ownership.md": "82f95ecf84aefdb6e26b57129247c86fdf165565020f34985ff6688365024ae6",
+    "skills/data-oriented-java/references/semantic-identity.md": "e85fac7a314dbc68c54cb8db8210aa373728ebb8e5856a77e4a196df6c84dce5",
+    "skills/data-oriented-java/references/state-transitions.md": "28ae03a9d2378a8b09eee74725bd6ac3e24c79b5c75be8bd90539c0d71377a22"
+  },
+  "skill_tree_sha256": "df5f7d90b4f9a5a465ecd1654c4fef6745b98d0669cc55702d9afb7e752669f0",
+  "status": "not_started",
+  "usage": {
+    "cached_input_tokens": null,
+    "explanation": "No implementation session started; no model or implementation resource metrics are available.",
+    "input_tokens": null,
+    "output_tokens": null,
+    "tool_calls": null
+  }
+}

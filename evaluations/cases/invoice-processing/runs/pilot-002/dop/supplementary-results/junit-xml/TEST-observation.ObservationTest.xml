@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="observation.ObservationTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-20T11:44:20.440Z" hostname="6bb500c44b24" time="0.049">
+  <properties/>
+  <testcase name="roundingAtDiscountedSubtotalIsInternallyConsistent()" classname="observation.ObservationTest" time="0.006"/>
+  <testcase name="publicAssessmentCanReplaceBlockedRejectionWithApproval()" classname="observation.ObservationTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

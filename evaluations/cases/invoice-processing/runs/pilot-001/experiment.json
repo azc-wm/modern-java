@@ -1,0 +1,72 @@
+{
+  "acceptance_scenario_count": 44,
+  "acceptance_scenarios_sha256": "80019dada566e8209cf43512bab44742c04a8d67f9fc4d6d02b4880f82a0fef5",
+  "blocking_limitation": {
+    "gate": "7: equivalent runnable isolated Java/Gradle/JUnit environment",
+    "not_established": [
+      "A development configuration permitting Gradle local sockets without exposing host networking/services.",
+      "Live authenticated Luna availability and model revision.",
+      "Full effective subject instruction/tool inventories."
+    ],
+    "observed": "Both candidate tool sandboxes reject networking and fail Gradle FileLockContentionHandler before compilation."
+  },
+  "capabilities_evidence": "capabilities.json",
+  "case_id": "invoice-processing",
+  "comparative_conclusion": "No comparative evidence exists; neither condition was executed.",
+  "conditions": {
+    "baseline": "baseline/metadata.json",
+    "dop": "dop/metadata.json"
+  },
+  "coordinator_script_sha256": {
+    "evaluations/scripts/artifacts.py": "697798854eda9b0d4cf4150f2c09c3400a61736d1f4f4a16797d5ed427427412",
+    "evaluations/scripts/preflight.py": "7f15085d00b9184f2dd2e232df5b989e8f16937cc8d762e6459bdbb1c708efdb",
+    "evaluations/scripts/prepare_runtime.py": "129fb0912ecd3c31851655382965e70601586264d9ef6c5dc0c2c849455d5550"
+  },
+  "created_at": "2026-12-19T21:36:23.377004+00:00",
+  "evaluation_id": "EVAL-001",
+  "expected_results_sha256": "48ba4b60e85ec59e794b743d153e47025de919e9d967193d1c292f4b17741079",
+  "experiment_id": "pilot-001",
+  "frozen_file_count": 19,
+  "frozen_manifest": "frozen/manifest.json",
+  "frozen_manifest_sha256": "6d1c38118de361ca340710af97fb6b82d96e334593463a2113c266901c47f431",
+  "implementations_completed": 0,
+  "implementations_started": 0,
+  "independent_assessment": {
+    "performed": false,
+    "reason": "No implementations exist to assess."
+  },
+  "isolation_certified": false,
+  "isolation_evidence": "preflight-20261219T213544773077Z.json",
+  "model_provider_revision": null,
+  "pair_valid_for_comparison": false,
+  "planned_model": "gpt-6-luna",
+  "planned_reasoning_effort": "low",
+  "planned_seed_tree_sha256": "16970076432c4385fadee000ced1387e86d824de6c265f1dacf4f9aa825a99dd",
+  "planned_wall_clock_limit_seconds": 1200,
+  "preflight_attempts": [
+    "preflight-20261219T213039735484Z.json",
+    "preflight-20261219T213316160990Z.json",
+    "preflight-20261219T213544773077Z.json",
+    "preflight.json"
+  ],
+  "prompt_sha256": "cd4c1214cd8a63ac69462af1745d579e8fd6118b1b9e8898d01265991166d387",
+  "protocol_deviations": [],
+  "protocol_sha256": "ef26310b2bddbf1b983d8ce61b8eff7050d27bdedd17f4c4fe30c1893e01d9a7",
+  "requested_execution_order": [
+    "baseline",
+    "dop"
+  ],
+  "rubric_sha256": "eb57d1c63d7ae2efafd505bbd505e356382249ee99b42cf1783551bd22f2451f",
+  "runtime_preparation_evidence": "runtime-preparation.json",
+  "scores": null,
+  "sequential_launch_recheck": "sequential-launch-preflight.json",
+  "skill_tree_sha256": "df5f7d90b4f9a5a465ecd1654c4fef6745b98d0669cc55702d9afb7e752669f0",
+  "status": "blocked_before_execution",
+  "stopping_rule_applied": "Do not execute either subject until every isolation/environment gate is verified.",
+  "unrecorded_preparation_failures": [
+    "Installed codex sandbox rejects --strict-config; removed for sandbox probes.",
+    "Nested network namespace setup was denied in coordinator sandbox; approved host execution supported it.",
+    "Initial isolated probe used host Codex symlink outside private root; corrected to real Nix store path.",
+    "One preparation attempt encountered an existing skills directory; made preparation idempotent before rerunning."
+  ]
+}

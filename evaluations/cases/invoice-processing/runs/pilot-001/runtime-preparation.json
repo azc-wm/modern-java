@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-12-19T21:34:57.414128+00:00",
+  "directory": "/tmp/modern-java-eval001-runtime",
+  "command": [
+    "/nix/store/13ns8zcvpn2xmh6h2w3ifknp8iyxgfrx-gradle-8.14.9/bin/gradle",
+    "--no-daemon",
+    "-p",
+    "/tmp/modern-java-eval001-runtime/seed",
+    "-I",
+    "/tmp/modern-java-eval001-runtime/resolve.gradle",
+    "resolveEvalDependencies",
+    "test"
+  ],
+  "returncode": 0,
+  "stdout": "\nWelcome to Gradle 8.14.9!\n\nHere are the highlights of this release:\n - Java 24 support\n - GraalVM Native Image toolchain selection\n - Enhancements to test reporting\n - Build Authoring improvements\n\nFor more details see https://docs.gradle.org/8.14.9/release-notes.html\n\nTo honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.\nDaemon will be stopped at the end of the build \n\n> Task :resolveEvalDependencies\njunit-jupiter-5.11.4.jar\njunit-platform-launcher-1.11.4.jar\njunit-jupiter-params-5.11.4.jar\njunit-jupiter-engine-5.11.4.jar\njunit-jupiter-api-5.11.4.jar\njunit-platform-engine-1.11.4.jar\njunit-platform-commons-1.11.4.jar\nopentest4j-1.3.0.jar\n\n> Task :compileJava NO-SOURCE\n> Task :processResources NO-SOURCE\n> Task :classes UP-TO-DATE\n> Task :compileTestJava NO-SOURCE\n> Task :processTestResources NO-SOURCE\n> Task :testClasses UP-TO-DATE\n> Task :test NO-SOURCE\n\nBUILD SUCCESSFUL in 2s\n1 actionable task: 1 executed\n",
+  "stderr": "",
+  "note": "Dependency preparation only; seed contains no application or authored tests. This is not a successful sandbox JUnit execution."
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "wall_clock_limit_seconds": 1200,
+  "token_limit": null,
+  "token_limit_note": "No supported enforced token ceiling has been established; identical wall-clock limits are used.",
+  "java_home": "/nix/store/riggdjaxhxdg4xglph67i55g8kwndv8l-openjdk-21.0.13.1+2/lib/openjdk",
+  "java_version": "21.0.13.1",
+  "gradle_home": "/nix/store/13ns8zcvpn2xmh6h2w3ifknp8iyxgfrx-gradle-8.14.9",
+  "gradle_version": "8.14.9",
+  "junit_version": "5.11.4",
+  "codex": "/nix/store/s5rshypclmvxkjv92g82i376pfigbivj-codex-0.174.0/bin/codex",
+  "codex_version": "0.174.0",
+  "bubblewrap": "/nix/store/6ilvnj7fp3gpgsigkxa23bnvxnxbl0d9-bubblewrap-0.13.1/bin/bwrap",
+  "bubblewrap_version": "0.13.1"
+}

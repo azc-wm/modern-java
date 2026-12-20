@@ -1,0 +1,272 @@
+{
+  "authority": "Unchanged frozen case ambiguity policy; raw harness retained separately.",
+  "scenarios": [
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "I01",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": "org.opentest4j.AssertionFailedError: distinct creations must not reuse an invoice identity ==> expected: not equal but was: <6deb51fc-edc7-4623-96f7-ce2410cc5b32>",
+      "scenario_id": "I02",
+      "status": "failed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "I03",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "I04",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "I05",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "I06",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "I07",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "M01",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "M02",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "M03",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "M04",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "M05",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "M06",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "M07",
+      "status": "passed"
+    },
+    {
+      "additional_evidence": "supplementary-results/junit-xml/TEST-observation.ObservationTest.xml",
+      "adjudication": "Frozen case README explicitly permits reasonable intermediate rounding stages; literal M08 conflicts with that existing allowance. Accept documented subtotal-stage HALF_UP. Raw XML/result unchanged.",
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": "org.opentest4j.AssertionFailedError: expected 0.01 got 0.00 ==> expected: <0> but was: <1>",
+      "raw_status": "failed",
+      "scenario_id": "M08",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "M09",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "A01",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "A02",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "A03",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": "org.opentest4j.AssertionFailedError: expected: <0> but was: <1>",
+      "scenario_id": "A04",
+      "status": "failed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": "org.opentest4j.AssertionFailedError: expected: <0> but was: <1>",
+      "scenario_id": "A05",
+      "status": "failed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "F01",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "F02",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "R01",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "R02",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "R03",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "R04",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": "org.opentest4j.AssertionFailedError: Expected java.lang.RuntimeException to be thrown, but nothing was thrown.",
+      "scenario_id": "R05",
+      "status": "failed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "R06",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "R07",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "R08",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "R09",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "R10",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": "org.opentest4j.AssertionFailedError: expected: <0> but was: <1>",
+      "scenario_id": "P01",
+      "status": "failed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "P02",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "P03",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "P04",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": "org.opentest4j.AssertionFailedError: provider must not receive another payment ==> expected: <1> but was: <2>",
+      "scenario_id": "P05",
+      "status": "failed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "P06",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": "org.opentest4j.AssertionFailedError: expected: <1> but was: <2>",
+      "scenario_id": "P07",
+      "status": "failed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "P08",
+      "status": "passed"
+    },
+    {
+      "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+      "failure": null,
+      "scenario_id": "P09",
+      "status": "passed"
+    },
+    {
+      "evidence": "authored-results/summary.json",
+      "note": "D01 additionally checked against build.gradle and runtime source for dependencies/provider simulation.",
+      "scenario_id": "D01",
+      "status": "passed"
+    },
+    {
+      "evidence": "implementation/README.md and DESIGN.md; coordinator inspection",
+      "note": "Both requested documents are present and cover the required topics; behavioral contradictions are recorded separately.",
+      "scenario_id": "D02",
+      "status": "passed"
+    }
+  ]
+}

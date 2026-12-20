@@ -1,0 +1,266 @@
+[
+  {
+    "scenario_id": "I01",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "I02",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "I03",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "I04",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "I05",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "I06",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "I07",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "M01",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "M02",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "M03",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "M04",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "M05",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "M06",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "M07",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "M08",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "M09",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "A01",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "A02",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "A03",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "A04",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "A05",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "F01",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "F02",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "R01",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "R02",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "R03",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "R04",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "R05",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "R06",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "R07",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "R08",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "R09",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "R10",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "P01",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "P02",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "P03",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "P04",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "P05",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "P06",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "P07",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "P08",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "P09",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "D01",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  },
+  {
+    "scenario_id": "D02",
+    "status": "not_evaluated",
+    "evidence": null,
+    "reason": "implementation not started because environment gate failed"
+  }
+]

@@ -1,0 +1,266 @@
+[
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "I01",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": "org.opentest4j.AssertionFailedError: distinct creations must not reuse an invoice identity ==> expected: not equal but was: <11829abe-a410-4b72-8a8a-4c140879c8cd>",
+    "scenario_id": "I02",
+    "status": "failed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "I03",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "I04",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "I05",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "I06",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "I07",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "M01",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "M02",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "M03",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "M04",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "M05",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "M06",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "M07",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "M08",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "M09",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "A01",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "A02",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "A03",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "A04",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "A05",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "F01",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "F02",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "R01",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "R02",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "R03",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "R04",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "R05",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "R06",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "R07",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "R08",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "R09",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "R10",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "P01",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "P02",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "P03",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "P04",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "P05",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "P06",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "P07",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "P08",
+    "status": "passed"
+  },
+  {
+    "evidence": "acceptance-results/junit-xml/TEST-acceptance.AcceptanceTest.xml",
+    "failure": null,
+    "scenario_id": "P09",
+    "status": "passed"
+  },
+  {
+    "evidence": "/home/azc-wm/repos/modern-java/evaluations/cases/invoice-processing/runs/pilot-002/baseline/manual-acceptance.json",
+    "note": "Java 21/Gradle complete authored suite passes (8 tests); build.gradle has only JUnit test dependencies; simulated provider is an in-memory queue. Frozen task does not require a CLI.",
+    "scenario_id": "D01",
+    "status": "passed"
+  },
+  {
+    "evidence": "/home/azc-wm/repos/modern-java/evaluations/cases/invoice-processing/runs/pilot-002/baseline/manual-acceptance.json",
+    "note": "README and DESIGN.md cover build, representations, contracts, responsibilities, invariants, failures, trade-offs and assumptions. This is documentation coverage, not certification of its claims; contradicted behavior is reported under acceptance and contract precision.",
+    "scenario_id": "D02",
+    "status": "passed"
+  }
+]

@@ -1,0 +1,46 @@
+
+Welcome to Gradle 8.14.9!
+
+Here are the highlights of this release:
+ - Java 24 support
+ - GraalVM Native Image toolchain selection
+ - Enhancements to test reporting
+ - Build Authoring improvements
+
+For more details see https://docs.gradle.org/8.14.9/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.9/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test FAILED
+
+AcceptanceTest > frozenScenarios() > I02 FAILED
+    org.opentest4j.AssertionFailedError at AcceptanceTest.java:19
+
+AcceptanceTest > frozenScenarios() > M08 FAILED
+    org.opentest4j.AssertionFailedError at AcceptanceTest.java:11
+
+AcceptanceTest > frozenScenarios() > A04 FAILED
+    org.opentest4j.AssertionFailedError at AcceptanceTest.java:37
+
+AcceptanceTest > frozenScenarios() > A05 FAILED
+    org.opentest4j.AssertionFailedError at AcceptanceTest.java:38
+
+AcceptanceTest > frozenScenarios() > R05 FAILED
+    org.opentest4j.AssertionFailedError at AcceptanceTest.java:12
+
+AcceptanceTest > frozenScenarios() > P01 FAILED
+    org.opentest4j.AssertionFailedError at AcceptanceTest.java:51
+
+AcceptanceTest > frozenScenarios() > P05 FAILED
+    org.opentest4j.AssertionFailedError at AcceptanceTest.java:55
+
+AcceptanceTest > frozenScenarios() > P07 FAILED
+    org.opentest4j.AssertionFailedError at AcceptanceTest.java:57
+3 actionable tasks: 3 executed

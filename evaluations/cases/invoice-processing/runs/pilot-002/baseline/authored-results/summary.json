@@ -1,0 +1,57 @@
+{
+  "cases": [
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "rejectsInvalidInvoiceInput()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "rejectsCrossInvoiceOrStaleAssessmentsAndFinalizedEdits()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "enforcesAssessmentOrderAndInvalidatesOnLineEdit()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "unknownPaymentRequiresResolutionAndDeclinesCanBeRetried()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "approvalPrecedenceReviewAndReviewerApproval()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "roundsHalfUpAndSupportsExemptionAndFullDiscount()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "validatesPercentagesAndReviewThreshold()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "completesDiscountTaxApprovalFinalizationAndPayment()",
+      "passed": true
+    }
+  ],
+  "copy": "/tmp/assessment-copy-q3eqaq_c",
+  "delivered_code_unchanged": true,
+  "passed": 8,
+  "returncode": 0,
+  "test_count": 8
+}

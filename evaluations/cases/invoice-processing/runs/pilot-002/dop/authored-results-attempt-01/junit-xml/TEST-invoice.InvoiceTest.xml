@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="invoice.InvoiceTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-20T11:24:24.561Z" hostname="cc9bb8bbd336" time="0.011">
+  <properties/>
+  <testcase name="approvalPrecedenceAndReview()" classname="invoice.InvoiceTest" time="0.007"/>
+  <testcase name="processesInvoiceAndRoundsHalfUp()" classname="invoice.InvoiceTest" time="0.001"/>
+  <testcase name="rejectsInvalidInput()" classname="invoice.InvoiceTest" time="0.0"/>
+  <testcase name="rejectsCrossInvoiceAssessments()" classname="invoice.InvoiceTest" time="0.0"/>
+  <testcase name="paymentOutcomesAndUnknownResolution()" classname="invoice.InvoiceTest" time="0.001"/>
+  <testcase name="declinedCanBeRetried()" classname="invoice.InvoiceTest" time="0.0"/>
+  <testcase name="discountAndExemptionCombine()" classname="invoice.InvoiceTest" time="0.0"/>
+  <testcase name="modificationInvalidatesAssessmentsAndFinalizedIsImmutable()" classname="invoice.InvoiceTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="acceptance.AcceptanceTest" tests="42" skipped="0" failures="8" errors="0" timestamp="2026-12-20T11:43:10.188Z" hostname="e78d76d2a238" time="0.055">
+  <properties/>
+  <testcase name="I01" classname="acceptance.AcceptanceTest" time="0.004"/>
+  <testcase name="I02" classname="acceptance.AcceptanceTest" time="0.022">
+    <failure message="org.opentest4j.AssertionFailedError: distinct creations must not reuse an invoice identity ==&gt; expected: not equal but was: &lt;67d2344e-95b7-4d32-ac2f-9bcfd79809c2&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: distinct creations must not reuse an invoice identity ==&gt; expected: not equal but was: &lt;67d2344e-95b7-4d32-ac2f-9bcfd79809c2&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertNotEquals.failEqual(AssertNotEquals.java:277)
+	at app//org.junit.jupiter.api.AssertNotEquals.assertNotEquals(AssertNotEquals.java:263)
+	at app//org.junit.jupiter.api.Assertions.assertNotEquals(Assertions.java:2832)
+	at app//acceptance.AcceptanceTest.lambda$new$1(AcceptanceTest.java:19)
+	at java.base@21.0.13.1/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="I03" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="I04" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="I05" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="I06" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="I07" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M01" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M02" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M03" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="M04" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M05" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M06" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M07" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M08" classname="acceptance.AcceptanceTest" time="0.001">
+    <failure message="org.opentest4j.AssertionFailedError: expected 0.01 got 0.00 ==&gt; expected: &lt;0&gt; but was: &lt;1&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: expected 0.01 got 0.00 ==&gt; expected: &lt;0&gt; but was: &lt;1&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at app//acceptance.AcceptanceTest.eq(AcceptanceTest.java:11)
+	at app//acceptance.AcceptanceTest.lambda$new$25(AcceptanceTest.java:32)
+	at java.base@21.0.13.1/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="M09" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="A01" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="A02" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="A03" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="A04" classname="acceptance.AcceptanceTest" time="0.0">
+    <failure message="org.opentest4j.AssertionFailedError: expected: &lt;0&gt; but was: &lt;1&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: expected: &lt;0&gt; but was: &lt;1&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+	at app//acceptance.AcceptanceTest.lambda$new$32(AcceptanceTest.java:37)
+	at java.base@21.0.13.1/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="A05" classname="acceptance.AcceptanceTest" time="0.0">
+    <failure message="org.opentest4j.AssertionFailedError: expected: &lt;0&gt; but was: &lt;1&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: expected: &lt;0&gt; but was: &lt;1&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+	at app//acceptance.AcceptanceTest.lambda$new$34(AcceptanceTest.java:38)
+	at java.base@21.0.13.1/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="F01" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="F02" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R01" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R02" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R03" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R04" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R05" classname="acceptance.AcceptanceTest" time="0.002">
+    <failure message="org.opentest4j.AssertionFailedError: Expected java.lang.RuntimeException to be thrown, but nothing was thrown." type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: Expected java.lang.RuntimeException to be thrown, but nothing was thrown.
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at app//org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:73)
+	at app//org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at app//org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3128)
+	at app//acceptance.AcceptanceTest.bad(AcceptanceTest.java:12)
+	at app//acceptance.AcceptanceTest.lambda$new$47(AcceptanceTest.java:45)
+	at java.base@21.0.13.1/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="R06" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R07" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="R08" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R09" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R10" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="P01" classname="acceptance.AcceptanceTest" time="0.0">
+    <failure message="org.opentest4j.AssertionFailedError: expected: &lt;0&gt; but was: &lt;1&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: expected: &lt;0&gt; but was: &lt;1&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+	at app//acceptance.AcceptanceTest.lambda$new$62(AcceptanceTest.java:51)
+	at java.base@21.0.13.1/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="P02" classname="acceptance.AcceptanceTest" time="0.006"/>
+  <testcase name="P03" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="P04" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="P05" classname="acceptance.AcceptanceTest" time="0.0">
+    <failure message="org.opentest4j.AssertionFailedError: provider must not receive another payment ==&gt; expected: &lt;1&gt; but was: &lt;2&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: provider must not receive another payment ==&gt; expected: &lt;1&gt; but was: &lt;2&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+	at app//acceptance.AcceptanceTest.lambda$new$67(AcceptanceTest.java:55)
+	at java.base@21.0.13.1/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="P06" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="P07" classname="acceptance.AcceptanceTest" time="0.0">
+    <failure message="org.opentest4j.AssertionFailedError: expected: &lt;1&gt; but was: &lt;2&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: expected: &lt;1&gt; but was: &lt;2&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+	at app//org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+	at app//org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+	at app//acceptance.AcceptanceTest.lambda$new$71(AcceptanceTest.java:57)
+	at java.base@21.0.13.1/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="P08" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="P09" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

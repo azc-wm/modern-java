@@ -1,0 +1,57 @@
+{
+  "cases": [
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "approvalPrecedenceAndReview()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "processesInvoiceAndRoundsHalfUp()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "rejectsInvalidInput()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "rejectsCrossInvoiceAssessments()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "paymentOutcomesAndUnknownResolution()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "declinedCanBeRetried()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "discountAndExemptionCombine()",
+      "passed": true
+    },
+    {
+      "class": "invoice.InvoiceTest",
+      "failure": null,
+      "name": "modificationInvalidatesAssessmentsAndFinalizedIsImmutable()",
+      "passed": true
+    }
+  ],
+  "copy": "/tmp/assessment-copy-43fhswku",
+  "delivered_code_unchanged": true,
+  "passed": 8,
+  "returncode": 0,
+  "test_count": 8
+}

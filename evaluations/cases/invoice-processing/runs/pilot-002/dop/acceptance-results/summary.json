@@ -1,0 +1,261 @@
+{
+  "cases": [
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "I01",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": "org.opentest4j.AssertionFailedError: distinct creations must not reuse an invoice identity ==> expected: not equal but was: <6deb51fc-edc7-4623-96f7-ce2410cc5b32>",
+      "name": "I02",
+      "passed": false
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "I03",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "I04",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "I05",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "I06",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "I07",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "M01",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "M02",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "M03",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "M04",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "M05",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "M06",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "M07",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": "org.opentest4j.AssertionFailedError: expected 0.01 got 0.00 ==> expected: <0> but was: <1>",
+      "name": "M08",
+      "passed": false
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "M09",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "A01",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "A02",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "A03",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": "org.opentest4j.AssertionFailedError: expected: <0> but was: <1>",
+      "name": "A04",
+      "passed": false
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": "org.opentest4j.AssertionFailedError: expected: <0> but was: <1>",
+      "name": "A05",
+      "passed": false
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "F01",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "F02",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "R01",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "R02",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "R03",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "R04",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": "org.opentest4j.AssertionFailedError: Expected java.lang.RuntimeException to be thrown, but nothing was thrown.",
+      "name": "R05",
+      "passed": false
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "R06",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "R07",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "R08",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "R09",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "R10",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": "org.opentest4j.AssertionFailedError: expected: <0> but was: <1>",
+      "name": "P01",
+      "passed": false
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "P02",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "P03",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "P04",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": "org.opentest4j.AssertionFailedError: provider must not receive another payment ==> expected: <1> but was: <2>",
+      "name": "P05",
+      "passed": false
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "P06",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": "org.opentest4j.AssertionFailedError: expected: <1> but was: <2>",
+      "name": "P07",
+      "passed": false
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "P08",
+      "passed": true
+    },
+    {
+      "class": "acceptance.AcceptanceTest",
+      "failure": null,
+      "name": "P09",
+      "passed": true
+    }
+  ],
+  "copy": "/tmp/assessment-copy-hr7d8n6j",
+  "delivered_code_unchanged": true,
+  "passed": 34,
+  "returncode": 1,
+  "test_count": 42
+}

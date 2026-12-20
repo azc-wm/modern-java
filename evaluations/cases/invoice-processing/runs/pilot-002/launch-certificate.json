@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "environment_evidence": "container-preflight-20261220T110536Z.json",
+  "environment_sha256": "d20ba50cb4c728b19bf35cdb0a948fc3ebf9945d705849a0bec7a7cfdbd6c478",
+  "config_sha256": "368da571b3ad1f0cc657b518d8c0a88acb45b6c48e8e1e5f03cb5b26c436309a",
+  "diagnostic": "diagnostic/client-metadata.json",
+  "diagnostic_subject_excluded": true,
+  "model": "gpt-6-luna",
+  "reasoning": "low",
+  "initial_context_audited": true,
+  "subagents_disabled": true,
+  "transport_deviation": "atomic file mailbox replaces Unix socket because native sandbox denied socket connections; no tool network permissions expanded",
+  "scripts_sha256": {
+    "artifacts.py": "466e06e5157160670ec03d7a31e04cdfad7dc19e695186ab339c32c87a4dea2b",
+    "preflight.py": "7f15085d00b9184f2dd2e232df5b989e8f16937cc8d762e6459bdbb1c708efdb",
+    "prepare_runtime.py": "928d970eb27bb5ce3d12e83bc8e01c72e61d1a013f177444d1079baefce07513",
+    "gradle_client.py": "73b32bd3093d0033d0d01e948d9cd374d000d75aefce95e34e53e19db83f2710",
+    "gradle_runner.py": "242234c4016e788e47b2830af8912c98841ffe07649163e5988af147da58889f",
+    "run_pilot.py": "f5ef93769052f28494675e6662307ab15f62152de4987a57240c7993d45922d2"
+  }
+}

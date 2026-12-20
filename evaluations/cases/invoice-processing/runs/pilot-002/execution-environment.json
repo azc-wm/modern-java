@@ -1,0 +1,29 @@
+{
+  "cache": "/tmp/modern-java-eval002-runtime/cache",
+  "frozen": "/home/azc-wm/repos/modern-java/evaluations/cases/invoice-processing/runs/pilot-002/frozen",
+  "image": "sha256:4a28aed131810aaee675456dd304fbcefdd35216a1484e36b4b0366fca257be4",
+  "order": [
+    "baseline",
+    "dop"
+  ],
+  "prepared_at": "2026-12-20T10:55:58.644844+00:00",
+  "run": "/home/azc-wm/repos/modern-java/evaluations/cases/invoice-processing/runs/pilot-002",
+  "runtime": {
+    "bubblewrap": "/nix/store/6ilvnj7fp3gpgsigkxa23bnvxnxbl0d9-bubblewrap-0.13.1/bin/bwrap",
+    "bubblewrap_version": "0.13.1",
+    "codex": "/nix/store/s5rshypclmvxkjv92g82i376pfigbivj-codex-0.174.0/bin/codex",
+    "codex_version": "0.174.0",
+    "gradle_home": "/nix/store/13ns8zcvpn2xmh6h2w3ifknp8iyxgfrx-gradle-8.14.9",
+    "gradle_version": "8.14.9",
+    "java_home": "/nix/store/riggdjaxhxdg4xglph67i55g8kwndv8l-openjdk-21.0.13.1+2/lib/openjdk",
+    "java_version": "21.0.13.1",
+    "junit_version": "5.11.4",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "low",
+    "token_limit": null,
+    "token_limit_note": "No supported enforced token ceiling has been established; identical wall-clock limits are used.",
+    "wall_clock_limit_seconds": 1200
+  },
+  "temporary_root": "/tmp/paired-sessions-ufc3i0xy",
+  "transport": "per-session atomic file mailbox; native Unix sockets were denied"
+}

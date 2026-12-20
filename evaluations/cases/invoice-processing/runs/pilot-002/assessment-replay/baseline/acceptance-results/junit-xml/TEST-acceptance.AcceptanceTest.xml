@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="acceptance.AcceptanceTest" tests="42" skipped="0" failures="1" errors="0" timestamp="2026-12-20T11:43:03.272Z" hostname="94e05bbda1be" time="0.03">
+  <properties/>
+  <testcase name="I01" classname="acceptance.AcceptanceTest" time="0.005"/>
+  <testcase name="I02" classname="acceptance.AcceptanceTest" time="0.003">
+    <failure message="org.opentest4j.AssertionFailedError: distinct creations must not reuse an invoice identity ==&gt; expected: not equal but was: &lt;11829abe-a410-4b72-8a8a-4c140879c8cd&gt;" type="org.opentest4j.AssertionFailedError">org.opentest4j.AssertionFailedError: distinct creations must not reuse an invoice identity ==&gt; expected: not equal but was: &lt;11829abe-a410-4b72-8a8a-4c140879c8cd&gt;
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at app//org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at app//org.junit.jupiter.api.AssertNotEquals.failEqual(AssertNotEquals.java:277)
+	at app//org.junit.jupiter.api.AssertNotEquals.assertNotEquals(AssertNotEquals.java:263)
+	at app//org.junit.jupiter.api.Assertions.assertNotEquals(Assertions.java:2832)
+	at app//acceptance.AcceptanceTest.lambda$new$1(AcceptanceTest.java:19)
+	at java.base@21.0.13.1/java.util.Optional.ifPresent(Optional.java:178)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base@21.0.13.1/java.util.ArrayList.forEach(ArrayList.java:1596)
+</failure>
+  </testcase>
+  <testcase name="I03" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="I04" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="I05" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="I06" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="I07" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M01" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M02" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="M03" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M04" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M05" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M06" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M07" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M08" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="M09" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="A01" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="A02" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="A03" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="A04" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="A05" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="F01" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="F02" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R01" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R02" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R03" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R04" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R05" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R06" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="R07" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R08" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R09" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="R10" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="P01" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="P02" classname="acceptance.AcceptanceTest" time="0.005"/>
+  <testcase name="P03" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="P04" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="P05" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="P06" classname="acceptance.AcceptanceTest" time="0.001"/>
+  <testcase name="P07" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="P08" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <testcase name="P09" classname="acceptance.AcceptanceTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

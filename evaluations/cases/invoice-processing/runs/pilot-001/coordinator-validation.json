@@ -1,0 +1,53 @@
+{
+  "recorded_at": "2026-12-19T21:38:57.951417+00:00",
+  "checks": [
+    {
+      "command": [
+        "/nix/store/phzh0ymkfypfmmcgcdmj6rhd73iypiax-python3-3.14.10/bin/python3",
+        "-B",
+        "evaluations/scripts/artifacts.py",
+        "verify"
+      ],
+      "returncode": 0,
+      "stdout": "Verified 19 frozen inputs and their current sources.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/nix/store/phzh0ymkfypfmmcgcdmj6rhd73iypiax-python3-3.14.10/bin/python3",
+        "-B",
+        "scripts/compose.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "stdout": "Generated skills are up to date.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/nix/store/phzh0ymkfypfmmcgcdmj6rhd73iypiax-python3-3.14.10/bin/python3",
+        "-B",
+        "scripts/validate_skills.py"
+      ],
+      "returncode": 0,
+      "stdout": "Valid skill: /home/azc-wm/repos/modern-java/skills/data-oriented-java\nValid skill: /home/azc-wm/repos/modern-java/skills/java-architecture\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/nix/store/phzh0ymkfypfmmcgcdmj6rhd73iypiax-python3-3.14.10/bin/python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "returncode": 0,
+      "stdout": "Generated skills in skills/.\nGenerated skills in skills/.\nGenerated skills in skills/.\nGenerated skills in skills/.\nGenerated skills in skills/.\nGenerated skills in skills/.\nGenerated skills in skills/.\nFrozen 1 inputs: run/frozen/manifest.json\nVerified 1 frozen inputs and their current sources.\nFrozen 1 inputs: run/frozen/manifest.json\ncurrent input file set differs from freeze\nFrozen 1 inputs: run/frozen/manifest.json\nsource mismatch: prompt.md\nFrozen 1 inputs: run/frozen/manifest.json\nfrozen mismatch: prompt.md\n",
+      "stderr": "test_check_detects_stale_artifacts (test_compose.ComposeTests.test_check_detects_stale_artifacts) ... missing: skills/example/SKILL.md\nmissing: skills/example/references/guide.md\nunexpected: skills/old-skill/SKILL.md\nunexpected directory: skills/old-skill\nok\ntest_check_reports_drift_without_modifying_files (test_compose.ComposeTests.test_check_reports_drift_without_modifying_files) ... modified: skills/example/SKILL.md\nok\ntest_composes_policy_and_preserves_frontmatter_and_resources (test_compose.ComposeTests.test_composes_policy_and_preserves_frontmatter_and_resources) ... ok\ntest_generation_is_deterministic_and_idempotent (test_compose.ComposeTests.test_generation_is_deterministic_and_idempotent) ... ok\ntest_generation_removes_skills_without_sources (test_compose.ComposeTests.test_generation_removes_skills_without_sources) ... ok\ntest_multiple_skills_can_include_the_same_policy (test_compose.ComposeTests.test_multiple_skills_can_include_the_same_policy) ... ok\ntest_rejects_malformed_directive (test_compose.ComposeTests.test_rejects_malformed_directive) ... ok\ntest_rejects_missing_policy (test_compose.ComposeTests.test_rejects_missing_policy) ... ok\ntest_rejects_nested_inclusion (test_compose.ComposeTests.test_rejects_nested_inclusion) ... ok\ntest_rejects_path_traversal_and_paths_outside_policies (test_compose.ComposeTests.test_rejects_path_traversal_and_paths_outside_policies) ... ok\ntest_rejects_repository_policy_dependencies_in_generated_skills (test_compose.ComposeTests.test_rejects_repository_policy_dependencies_in_generated_skills) ... ok\ntest_freeze_is_verifiable_and_cannot_be_overwritten (test_evaluation_artifacts.FrozenInputTests.test_freeze_is_verifiable_and_cannot_be_overwritten) ... usage: python3 -m unittest [-h] {freeze,verify}\npython3 -m unittest: error: already frozen; use verify or create a new run instead of overwriting\nok\ntest_verification_detects_added_inputs (test_evaluation_artifacts.FrozenInputTests.test_verification_detects_added_inputs) ... ok\ntest_verification_detects_source_and_snapshot_tampering_without_repair (test_evaluation_artifacts.FrozenInputTests.test_verification_detects_source_and_snapshot_tampering_without_repair) ... ok\ntest_accepts_maximum_name_length (test_validate_skills.ValidationTests.test_accepts_maximum_name_length) ... ok\ntest_accepts_optional_fields_and_string_metadata (test_validate_skills.ValidationTests.test_accepts_optional_fields_and_string_metadata) ... ok\ntest_accepts_plain_and_folded_descriptions (test_validate_skills.ValidationTests.test_accepts_plain_and_folded_descriptions) ... ok\ntest_accepts_quoted_strings_and_unrestricted_markdown_body (test_validate_skills.ValidationTests.test_accepts_quoted_strings_and_unrestricted_markdown_body) ... ok\ntest_cli_fails_for_empty_or_missing_skill_directories (test_validate_skills.ValidationTests.test_cli_fails_for_empty_or_missing_skill_directories) ... /tmp/tmpk29pk5es: [Errno 2] No such file or directory: '/tmp/tmpk29pk5es/SKILL.md'\n/tmp/tmpk29pk5es/missing-entrypoint: [Errno 2] No such file or directory: '/tmp/tmpk29pk5es/missing-entrypoint/SKILL.md'\nok\ntest_enforces_description_and_compatibility_limits (test_validate_skills.ValidationTests.test_enforces_description_and_compatibility_limits) ... ok\ntest_folded_description_length_uses_decoded_value (test_validate_skills.ValidationTests.test_folded_description_length_uses_decoded_value) ... ok\ntest_rejects_duplicates_unknown_fields_and_unsupported_yaml (test_validate_skills.ValidationTests.test_rejects_duplicates_unknown_fields_and_unsupported_yaml) ... ok\ntest_rejects_invalid_names_and_directory_mismatch (test_validate_skills.ValidationTests.test_rejects_invalid_names_and_directory_mismatch) ... ok\ntest_rejects_missing_or_unclosed_frontmatter_and_missing_fields (test_validate_skills.ValidationTests.test_rejects_missing_or_unclosed_frontmatter_and_missing_fields) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 0.013s\n\nOK\n"
+    }
+  ],
+  "subject_execution": false
+}

@@ -1,0 +1,46 @@
+{
+  "baseline": {
+    "completed_tool_events": {
+      "command_execution": 4,
+      "file_change": 3
+    },
+    "delivery_integrity_matches": true,
+    "production": {
+      "declared_types": 15,
+      "files": 10,
+      "nonblank_lines": 176,
+      "public_keywords": 40
+    },
+    "test": {
+      "declared_types": 1,
+      "files": 1,
+      "nonblank_lines": 84,
+      "public_keywords": 0
+    }
+  },
+  "dop": {
+    "completed_tool_events": {
+      "command_execution": 6,
+      "file_change": 5
+    },
+    "delivery_integrity_matches": true,
+    "production": {
+      "declared_types": 18,
+      "files": 4,
+      "nonblank_lines": 159,
+      "public_keywords": 55
+    },
+    "test": {
+      "declared_types": 1,
+      "files": 1,
+      "nonblank_lines": 82,
+      "public_keywords": 0
+    }
+  },
+  "method": {
+    "lines": "Nonblank authored Java source lines, including comments; separate main/test roots.",
+    "public_keywords": "Lexical public keywords in production sources; proxy only, not a complete Java API count.",
+    "tools": "Completed public events by item id, avoiding started/completed double counting.",
+    "types": "Lexical class/interface/record/enum declarations; includes nested types; excludes generated members."
+  }
+}

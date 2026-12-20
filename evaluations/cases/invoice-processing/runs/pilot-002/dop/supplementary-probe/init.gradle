@@ -1,0 +1,1 @@
+allprojects { plugins.withId('java') { sourceSets.test.java.srcDir('/workspace/acceptance'); tasks.withType(Test).configureEach { useJUnitPlatform(); filter { includeTestsMatching 'observation.ObservationTest' } } } }

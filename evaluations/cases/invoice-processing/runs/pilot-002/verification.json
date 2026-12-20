@@ -1,0 +1,73 @@
+{
+  "baseline_delivery_unchanged": true,
+  "baseline_fresh_user_context_exact_prompt": true,
+  "baseline_raw_archive_sha256": "5c2547dda48dcab468d68b1384e481596d4a24eae76ede31764c292b740dc2b4",
+  "baseline_replay_same_statuses": true,
+  "composition": {
+    "command": [
+      "/nix/store/phzh0ymkfypfmmcgcdmj6rhd73iypiax-python3-3.14.10/bin/python3",
+      "-B",
+      "scripts/compose.py",
+      "--check"
+    ],
+    "returncode": 1,
+    "stderr": "missing: skills/java-data-oriented/SKILL.md\nmissing: skills/java-data-oriented/references/algebraic-data-types.md\nmissing: skills/java-data-oriented/references/constrained-values.md\nmissing: skills/java-data-oriented/references/data-transformations.md\nmissing: skills/java-data-oriented/references/failure-representation.md\nmissing: skills/java-data-oriented/references/mutability.md\nmissing: skills/java-data-oriented/references/optionality.md\nmissing: skills/java-data-oriented/references/ownership.md\nmissing: skills/java-data-oriented/references/semantic-identity.md\nmissing: skills/java-data-oriented/references/state-transitions.md\nmissing: skills/java-idioms/SKILL.md\nmissing: skills/java-idioms/references/collections.md\nmissing: skills/java-idioms/references/streams.md\nunexpected: skills/data-oriented-java/SKILL.md\nunexpected: skills/data-oriented-java/references/algebraic-data-types.md\nunexpected: skills/data-oriented-java/references/constrained-values.md\nunexpected: skills/data-oriented-java/references/data-transformations.md\nunexpected: skills/data-oriented-java/references/failure-representation.md\nunexpected: skills/data-oriented-java/references/mutability.md\nunexpected: skills/data-oriented-java/references/optionality.md\nunexpected: skills/data-oriented-java/references/ownership.md\nunexpected: skills/data-oriented-java/references/semantic-identity.md\nunexpected: skills/data-oriented-java/references/state-transitions.md\nunexpected directory: skills/data-oriented-java\nunexpected directory: skills/data-oriented-java/references\n",
+    "stdout": ""
+  },
+  "current_certify_replayed_on_disposable_copies_of_actual_evidence": true,
+  "dop_delivery_unchanged": true,
+  "dop_fresh_user_context_exact_prompt": true,
+  "dop_raw_archive_sha256": "6a41a99e7c7c252ba5040d932646d4ea4c4580bd8416175a79d7a4e9891e7f80",
+  "dop_replay_same_statuses": true,
+  "frozen_inputs": {
+    "command": [
+      "/nix/store/phzh0ymkfypfmmcgcdmj6rhd73iypiax-python3-3.14.10/bin/python3",
+      "-B",
+      "evaluations/scripts/artifacts.py",
+      "verify",
+      "--run",
+      "pilot-002",
+      "--frozen-only"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "Verified 19 inputs (snapshot only).\n"
+  },
+  "frozen_skill_validation": {
+    "command": [
+      "/nix/store/phzh0ymkfypfmmcgcdmj6rhd73iypiax-python3-3.14.10/bin/python3",
+      "-B",
+      "scripts/validate_skills.py",
+      "evaluations/cases/invoice-processing/runs/pilot-002/frozen/skills/data-oriented-java"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "Valid skill: evaluations/cases/invoice-processing/runs/pilot-002/frozen/skills/data-oriented-java\n"
+  },
+  "scripts_parse": true,
+  "skill_validation": {
+    "command": [
+      "/nix/store/phzh0ymkfypfmmcgcdmj6rhd73iypiax-python3-3.14.10/bin/python3",
+      "-B",
+      "scripts/validate_skills.py"
+    ],
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "Valid skill: /home/azc-wm/repos/modern-java/skills/data-oriented-java\nValid skill: /home/azc-wm/repos/modern-java/skills/java-architecture\n"
+  },
+  "unit_tests": {
+    "command": [
+      "/nix/store/phzh0ymkfypfmmcgcdmj6rhd73iypiax-python3-3.14.10/bin/python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-q"
+    ],
+    "returncode": 0,
+    "stderr": "missing: skills/example/SKILL.md\nmissing: skills/example/references/guide.md\nunexpected: skills/old-skill/SKILL.md\nunexpected directory: skills/old-skill\nmodified: skills/example/SKILL.md\nusage: python3 -m unittest [-h] [--run RUN] [--from-run FROM_RUN]\n                           [--frozen-only]\n                           {freeze,verify}\npython3 -m unittest: error: already frozen; use verify or create a new run instead of overwriting\n/tmp/tmpqs8agcqz: [Errno 2] No such file or directory: '/tmp/tmpqs8agcqz/SKILL.md'\n/tmp/tmpqs8agcqz/missing-entrypoint: [Errno 2] No such file or directory: '/tmp/tmpqs8agcqz/missing-entrypoint/SKILL.md'\n----------------------------------------------------------------------\nRan 34 tests in 0.151s\n\nOK\n",
+    "stdout": "Generated skills in skills/.\nGenerated skills in skills/.\nGenerated skills in skills/.\nGenerated skills in skills/.\nGenerated skills in skills/.\nGenerated skills in skills/.\nGenerated skills in skills/.\nFrozen 1 inputs: run/frozen/manifest.json\nVerified 1 inputs (snapshot and sources).\nFrozen 1 inputs: case/runs/first/frozen/manifest.json\nFrozen 1 inputs: case/runs/second/frozen/manifest.json\nVerified 1 inputs (snapshot only).\nsource mismatch: prompt.md\nFrozen 1 inputs: run/frozen/manifest.json\ncurrent input file set differs from freeze\nFrozen 1 inputs: run/frozen/manifest.json\nsource mismatch: prompt.md\nFrozen 1 inputs: run/frozen/manifest.json\nfrozen mismatch: prompt.md\nFrozen 1 inputs: run/frozen/manifest.json\nfrozen input file set differs from manifest\n/tmp/tmpmsjmzsnm/launch-certificate.json\n"
+  }
+}

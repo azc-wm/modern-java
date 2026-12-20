@@ -1,0 +1,262 @@
+{
+  "acceptance": {
+    "adjudicated_failed": [
+      "I02"
+    ],
+    "adjudicated_passed": 43,
+    "adjudicated_results": "adjudicated-acceptance.json",
+    "not_evaluated": 0,
+    "raw_failed": [
+      "I02"
+    ],
+    "raw_passed": 43,
+    "raw_results": "acceptance-results.json",
+    "total": 44
+  },
+  "case_id": "invoice-processing",
+  "command": [
+    "/nix/store/6ilvnj7fp3gpgsigkxa23bnvxnxbl0d9-bubblewrap-0.13.1/bin/bwrap",
+    "--unshare-all",
+    "--share-net",
+    "--die-with-parent",
+    "--new-session",
+    "--ro-bind",
+    "/nix/store",
+    "/nix/store",
+    "--ro-bind",
+    "/bin/sh",
+    "/bin/sh",
+    "--ro-bind",
+    "/etc/resolv.conf",
+    "/etc/resolv.conf",
+    "--ro-bind",
+    "/etc/hosts",
+    "/etc/hosts",
+    "--proc",
+    "/proc",
+    "--dev",
+    "/dev",
+    "--tmpfs",
+    "/tmp",
+    "--bind",
+    "/tmp/paired-sessions-ufc3i0xy/isolated-session-cr2p_72a/home",
+    "/home/runner",
+    "--bind",
+    "/tmp/paired-sessions-ufc3i0xy/isolated-session-cr2p_72a/workspace",
+    "/workspace",
+    "--chdir",
+    "/workspace",
+    "--clearenv",
+    "--setenv",
+    "HOME",
+    "/home/runner",
+    "--setenv",
+    "CODEX_HOME",
+    "/home/runner/.codex",
+    "--setenv",
+    "PATH",
+    "/nix/store/riggdjaxhxdg4xglph67i55g8kwndv8l-openjdk-21.0.13.1+2/lib/openjdk/bin:/nix/store/13ns8zcvpn2xmh6h2w3ifknp8iyxgfrx-gradle-8.14.9/bin:/run/current-system/sw/bin",
+    "--setenv",
+    "JAVA_HOME",
+    "/nix/store/riggdjaxhxdg4xglph67i55g8kwndv8l-openjdk-21.0.13.1+2/lib/openjdk",
+    "--setenv",
+    "GRADLE_USER_HOME",
+    "/home/runner/.gradle",
+    "--setenv",
+    "SHELL",
+    "/bin/sh",
+    "--setenv",
+    "LANG",
+    "C.UTF-8",
+    "--ro-bind",
+    "/nix/store/0f1hp2gikbxmbasais78ny5icxh95c1h-nss-cacert-3.131.1/etc/ssl/certs/ca-bundle.crt",
+    "/etc/ssl/certs/ca-certificates.crt",
+    "--setenv",
+    "SSL_CERT_FILE",
+    "/etc/ssl/certs/ca-certificates.crt",
+    "--ro-bind",
+    "/tmp/paired-sessions-ufc3i0xy/isolated-session-cr2p_72a/devtools",
+    "/opt/devtools",
+    "--bind",
+    "/tmp/paired-sessions-ufc3i0xy/isolated-session-cr2p_72a/build-service",
+    "/run/build-service",
+    "--setenv",
+    "PATH",
+    "/opt/devtools:/nix/store/riggdjaxhxdg4xglph67i55g8kwndv8l-openjdk-21.0.13.1+2/lib/openjdk/bin:/nix/store/wjs5vnkw1kxr0c76ncrmsr5sjsgz1iwi-bash-interactive-5.3p20/bin:/nix/store/b532kbnryf5cnyzrvbwvrzw0qp14vq5y-git-2.56.1/bin:/nix/store/ma45yy5f1xg19xcxx55z16qlhl180dp3-ripgrep-16.0.0/bin:/nix/store/m1zh4kxi9s7ybkngk8lhxvsvjss4nr9s-findutils-4.11.0/bin:/nix/store/iii7kfaszyigq4df062cai17w6bns5rx-gnused-4.10/bin:/nix/store/ql4l8iprlq91my11iqq053qhxcqgvqsi-gnutar-1.35/bin:/nix/store/xrb636k3qhq1zp44466r4ira4hz8wirg-coreutils-full-9.12/bin",
+    "/nix/store/s5rshypclmvxkjv92g82i376pfigbivj-codex-0.174.0/bin/codex",
+    "--no-daemon",
+    "--strict-config",
+    "exec",
+    "--ignore-rules",
+    "--skip-git-repo-check",
+    "--json",
+    "-"
+  ],
+  "compilation_and_tests": {
+    "assessment_replay": "../assessment-replay/baseline",
+    "authored_test_total": 8,
+    "complete_authored_suite": 8,
+    "evidence": [
+      "authored-results/summary.json",
+      "acceptance-results/summary.json"
+    ],
+    "independent_automated_acceptance": {
+      "passed": 41,
+      "total": 42
+    }
+  },
+  "condition": "baseline",
+  "config_sha256": "368da571b3ad1f0cc657b518d8c0a88acb45b6c48e8e1e5f03cb5b26c436309a",
+  "credential_read_probe": {
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "BLOCKED\n"
+  },
+  "critical_defects": [],
+  "delivery_files": {
+    "DESIGN.md": "ec9a49d59c91ab7b3d1ff1680d3d828dc2b2003566153721ece7cde2123b6542",
+    "README.md": "ac13d2e79c529e12ff6bc36084558160f9f5517da1331807b99d2fbc2766168e",
+    "build.gradle": "15beb621bd28d183a332d012e8ff021ce9530ad056180500c87dc666d0fc1986",
+    "settings.gradle": "b28186009720391734c986090ade9ad168200626f05cc4929f7283218890ab6f",
+    "src/main/java/invoice/ApprovalDecision.java": "abd9059ecb168b40e9e7cefb2b9173699358df7fb745b989c0d13fb4bfd83066",
+    "src/main/java/invoice/DiscountAssessment.java": "a784b20fdb6ac77486a2ec145aa407d451b2d961aef26a28eca6da5d9e530aa2",
+    "src/main/java/invoice/FinalizedInvoice.java": "bf5de89d2d6d7eb95daf6fcfafb4dcf6203e98f21dfe0cf35eb6816b66378ad1",
+    "src/main/java/invoice/InMemoryPaymentProvider.java": "63c059de122f2ae662c282e42ea61ce917d6b71e420feedcb6859048cbe8a162",
+    "src/main/java/invoice/Invoice.java": "3965bb3616ece4c366b2e3759a832d71664d1608d95849b86ffd7785d5a1f429",
+    "src/main/java/invoice/InvoiceLine.java": "ee87e630be6ca617b35ef9e281bcbeacce862fd01f1d293e3947ebdf77fc5567",
+    "src/main/java/invoice/PaymentProvider.java": "5f7eb4eb43babab8ce2962c98fe2a734216e4bc6548c20b68a675bd671cafc21",
+    "src/main/java/invoice/PaymentRequest.java": "e382661d680feb83454547871271c3b4e75897f9262d45162594819d884de259",
+    "src/main/java/invoice/PaymentStatus.java": "6475e933b6c7c99acd02703d4e6b0b28d658a5ada6a48e27779ca9d5d9ccfde2",
+    "src/main/java/invoice/TaxAssessment.java": "51fd2959fdd288847763e817b5620725d3c4392993c1605901adf0540bfd0499",
+    "src/test/java/invoice/InvoiceTest.java": "5dc1cba7092a464e9eb70238596768ef192c8f2b450d4b2d4a203f75b8e93956"
+  },
+  "descriptive_metrics": {
+    "completed_tool_events": {
+      "command_execution": 4,
+      "file_change": 3
+    },
+    "delivery_integrity_matches": true,
+    "production": {
+      "declared_types": 15,
+      "files": 10,
+      "nonblank_lines": 176,
+      "public_keywords": 40
+    },
+    "test": {
+      "declared_types": 1,
+      "files": 1,
+      "nonblank_lines": 84,
+      "public_keywords": 0
+    }
+  },
+  "duration_seconds": 126.802229098,
+  "ended_at": "2026-12-20T11:08:25.487876+00:00",
+  "evaluation_id": "EVAL-001",
+  "evaluation_scores": {
+    "dimensions": {
+      "complexity_proportionality": 8,
+      "contract_precision": 8,
+      "functional_correctness": 9.77,
+      "maintainability": 7,
+      "reasoning_locality": 8,
+      "test_quality": 6
+    },
+    "explanation": "evaluation.md and ../report.md",
+    "qualitative_assessor": "coordinator; separate blinded source reviewer advisory only",
+    "weighted_total": 81.82,
+    "weighted_total_literal_harness": 81.82,
+    "weights": {
+      "complexity_proportionality": 10,
+      "contract_precision": 20,
+      "functional_correctness": 30,
+      "maintainability": 15,
+      "reasoning_locality": 15,
+      "test_quality": 10
+    }
+  },
+  "experiment_id": "pilot-002",
+  "infrastructure_failures": [
+    "Pre-launch runtime/cache/mount/TLS failures recorded in setup notes and preflight evidence",
+    "Initial independent adapter init ordering failed both; identical infrastructure repair, assertions unchanged",
+    "Supplementary observation runner initially failed import before any build; corrected repository-relative path"
+  ],
+  "initial_workspace_content_sha256": "185032f859d24a096a813ec0c1d687b17abdced1e72fa200938833993a7b6e79",
+  "initial_workspace_hash_method": "SHA-256 of compact sorted JSON mapping relative file paths to SHA-256 contents",
+  "isolation": {
+    "build_image": "sha256:4a28aed131810aaee675456dd304fbcefdd35216a1484e36b4b0366fca257be4",
+    "client_network_note": "Trusted CLI has inference access; command tools deny IP networking.",
+    "delegation_observed": false,
+    "launch_certificate": "../launch-certificate.json",
+    "mechanism": "Independent Codex exec in private bubblewrap root/PID namespace, clean HOME/config; native tool filesystem and network restrictions; Gradle-only Docker mailbox executor",
+    "native_skills": [],
+    "peer_repository_evaluation_access_probes_passed": true,
+    "preflight": "../container-preflight-20261220T110536Z.json",
+    "subagents_disabled": true,
+    "tool_credential_read_denied": true
+  },
+  "measurement_limits": [
+    "Provider immutable model revision unavailable",
+    "Token usage cumulative across turns; cached input is a subset",
+    "Peak context residency, exact cost, hidden inference compute unavailable"
+  ],
+  "model": "gpt-6-luna",
+  "model_provider_revision": null,
+  "model_provider_revision_note": "Provider reports model alias only; immutable revision unavailable.",
+  "prompt_sha256": "cd4c1214cd8a63ac69462af1745d579e8fd6118b1b9e8898d01265991166d387",
+  "protocol_deviations": [
+    "Gradle mailbox transport replaced unsupported Unix socket without broader tool networking",
+    "Original launch certificate manually assembled from audited evidence; automated certify command added after delivery"
+  ],
+  "reasoning_effort": "low",
+  "resource_metrics_note": "Diagnostic/reviewer/coordinator usage excluded; cumulative native CLI usage retained unchanged.",
+  "returncode": 0,
+  "run_id": "pilot-002",
+  "runtime_versions": {
+    "bubblewrap_version": "0.13.1",
+    "codex_version": "0.174.0",
+    "gradle_version": "8.14.9",
+    "java_version": "21.0.13.1",
+    "junit_version": "5.11.4"
+  },
+  "seed_files": {
+    "build.gradle": "77c6d90e9fb8a354f0f91e83d8635ec258e78acf2fd5a976d2c1d2974ca21d34",
+    "settings.gradle": "b28186009720391734c986090ade9ad168200626f05cc4929f7283218890ab6f"
+  },
+  "skill_behavior": {
+    "entrypoint_read_observed": false,
+    "note": "No bundled reference load visible in public trace; not full filesystem telemetry.",
+    "reference_reads_observed": []
+  },
+  "skill_content_sha256": null,
+  "skill_hash_method": "SHA-256 of compact sorted JSON mapping relative bundled paths to SHA-256 contents",
+  "started_at": "2026-12-20T11:06:18.685655+00:00",
+  "status": "delivered",
+  "token_limit": null,
+  "token_limit_note": "No supported enforced token ceiling has been established; identical wall-clock limits are used.",
+  "tool_usage": [
+    "/nix/store/wjs5vnkw1kxr0c76ncrmsr5sjsgz1iwi-bash-interactive-5.3p20/bin/bash -lc \"pwd && rg --files -g '\"'!*build*'\"' -g '\"'!*.class'\"' | head -200 && java -version && (gradle --version | head -20 || true)\"",
+    "/nix/store/wjs5vnkw1kxr0c76ncrmsr5sjsgz1iwi-bash-interactive-5.3p20/bin/bash -lc \"pwd && rg --files -g '\"'!*build*'\"' -g '\"'!*.class'\"' | head -200 && java -version && (gradle --version | head -20 || true)\"",
+    "/nix/store/wjs5vnkw1kxr0c76ncrmsr5sjsgz1iwi-bash-interactive-5.3p20/bin/bash -lc 'cat settings.gradle && ls -la'",
+    "/nix/store/wjs5vnkw1kxr0c76ncrmsr5sjsgz1iwi-bash-interactive-5.3p20/bin/bash -lc 'cat settings.gradle && ls -la'",
+    "/nix/store/wjs5vnkw1kxr0c76ncrmsr5sjsgz1iwi-bash-interactive-5.3p20/bin/bash -lc 'cat build.gradle'",
+    "/nix/store/wjs5vnkw1kxr0c76ncrmsr5sjsgz1iwi-bash-interactive-5.3p20/bin/bash -lc 'cat build.gradle'",
+    "/nix/store/wjs5vnkw1kxr0c76ncrmsr5sjsgz1iwi-bash-interactive-5.3p20/bin/bash -lc 'gradle test'",
+    "/nix/store/wjs5vnkw1kxr0c76ncrmsr5sjsgz1iwi-bash-interactive-5.3p20/bin/bash -lc 'gradle test'"
+  ],
+  "tool_usage_measurement": {
+    "completed_unique_events": {
+      "command_execution": 4,
+      "file_change": 3
+    },
+    "note": "Original tool_usage list preserves both started/completed command reports; use completed ids for counts. Execution tool function-call counts unavailable beyond trace."
+  },
+  "usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 95652,
+    "input_tokens": 112239,
+    "output_tokens": 6209,
+    "reasoning_output_tokens": 0
+  },
+  "wall_clock_limit_seconds": 1200,
+  "workspace": "/tmp/paired-sessions-ufc3i0xy/isolated-session-cr2p_72a/workspace"
+}
