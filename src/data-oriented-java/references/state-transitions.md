@@ -6,12 +6,12 @@
   - [Problem](#problem)
   - [Guarantees](#guarantees)
   - [Decision criteria](#decision-criteria)
+  - [Verification](#verification)
 - [Detailed guidance](#detailed-guidance)
   - [Transition signatures](#transition-signatures)
   - [Transition-specific outcomes](#transition-specific-outcomes)
   - [State provenance](#state-provenance)
   - [Execution guarantees](#execution-guarantees)
-  - [Complexity accounting](#complexity-accounting)
 
 ## Essentials
 
@@ -41,6 +41,10 @@ These guarantees do not establish that a state is current, that a transition has
 - Control construction when reaching a state must imply that a specific transition has occurred.
 - Distinguish state modeling from persistence, concurrency, and workflow execution.
 - Avoid introducing state machines or transition abstractions when direct operations are sufficient.
+
+### Verification
+
+Try skipping a decision, constructing its output directly and replaying an authentic prior result after a newer decision. Verify the effect boundary as well as the returned state.
 
 ## Detailed guidance
 
@@ -97,6 +101,8 @@ Approved approve(Draft invoice, Instant approvedAt);
 Paid pay(Approved invoice, Instant paidAt);
 ```
 
+These signatures illustrate nominal sequencing only. The sample constructors still admit null components and arbitrary timestamps. Establish required presence and temporal constraints separately.
+
 The type system prevents passing a Draft directly to pay or passing a Paid invoice to approve.
 
 ### Transition-specific outcomes
@@ -128,17 +134,14 @@ Public construction of an `Approved` invoice may bypass the approval operation, 
 
 When provenance is a required guarantee, restrict state construction and expose controlled transition operations.
 
+A public approval snapshot may be appropriate for display. If a command treats it as authority, verify who can issue it and whether a later decision supersedes it. An invoice ID and line revision can both match after a newer rejection. Where imports are unnecessary, keep the current decision inside its owner and expose only a query.
+
 ### Execution guarantees
+
+Before the first external submission, check all eligibility rules in one place. A later exception cannot undo a provider call. Test with a provider that would succeed and assert zero calls for prohibited submissions. When simultaneous requests are in scope, establish how the eligibility check and reservation are coordinated.
 
 Immutable state representations describe snapshots rather than authoritative current state.
 
 Coordinate persistence, concurrent modifications, transaction boundaries, and external effects when required by the transition.
 
 Type-safe transitions do not prevent stale-state execution or repeated processing.
-
-### Complexity accounting
-
-- Eliminated: invalid operation inputs and redundant state interpretation.
-- Centralized: transition rules and state-specific invariants.
-- Displaced: state dispatch, persistence coordination, and contextual validation to appropriate boundaries.
-- Introduced: additional state types, transition operations, and representation conversion.

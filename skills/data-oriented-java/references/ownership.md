@@ -6,12 +6,12 @@
   - [Problem](#problem)
   - [Guarantees](#guarantees)
   - [Decision criteria](#decision-criteria)
+  - [Verification](#verification)
 - [Detailed guidance](#detailed-guidance)
   - [Implicit shared ownership](#implicit-shared-ownership)
   - [Controlled ownership](#controlled-ownership)
   - [Ownership transfer](#ownership-transfer)
   - [Shared ownership](#shared-ownership)
-  - [Complexity accounting](#complexity-accounting)
   - [Architectural ownership](#architectural-ownership)
 
 ## Essentials
@@ -40,6 +40,10 @@ Java references do not encode or enforce ownership, borrowing, or ownership tran
 - Make ownership transfer explicit when avoiding copies is justified.
 - Constrain shared mutation through appropriate coordination mechanisms.
 - Prefer the simplest ownership model that preserves the required guarantees.
+
+### Verification
+
+List every writer, including aliases retained before a transfer. Try modifying state without the owner. Check compound updates against the required coordination model.
 
 ## Detailed guidance
 
@@ -104,13 +108,6 @@ Shared mutable state requires an explicit coordination model.
 Thread-safe collections protect individual collection operations but do not necessarily preserve invariants spanning multiple operations or representations.
 
 Prefer a single authority over each mutable invariant, even when multiple components participate in its management.
-
-### Complexity accounting
-
-- Eliminated: reasoning about uncontrolled external mutation and accidental interference.
-- Centralized: mutation authority and invariant preservation.
-- Displaced: change requests and coordination to ownership boundaries.
-- Introduced: copying, controlled operations, and potentially synchronization.
 
 ### Architectural ownership
 

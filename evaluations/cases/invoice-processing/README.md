@@ -1,8 +1,8 @@
-# Invoice processing — EVAL-001
+# Invoice processing — prospective revision 2
 
 The neutral task is [prompt.md](prompt.md). Acceptance scenarios and expected observable results are frozen before either implementation is launched. The case tests invoice invariants, decimal pricing, lifecycle and revision handling, and payment uncertainty without prescribing representation or architecture.
 
-The pilot is `runs/pilot-001/`. It contains experiment metadata, per-condition metadata/evaluation placeholders, preserved implementations if executed, and the comparative or blocking report. An empty implementation directory means no delivery, not a completed zero-line solution.
+The [results index](../../results/README.md) separates blocked pilot-001 and completed pilot-002. Both used revision 1. Use frozen inputs for historical reproduction. The live revision keeps 44 scenario IDs but strengthens their checks. Scores across revisions are not interchangeable.
 
 `seed/` contains only neutral Gradle build configuration for Java 21 and JUnit 5.11.4, with no production or test source, solution guidance, or repository instructions. Both subjects would receive the same seed. `runtime.json` records the intended equal toolchain and resource settings. Dependency preparation operates on a copy outside the repository; the isolated smoke-test source is a Java-version assertion and is never part of a subject's initial workspace.
 
@@ -10,7 +10,7 @@ The pilot is `runs/pilot-001/`. It contains experiment metadata, per-condition m
 
 Accept generated identifiers or caller-supplied identifiers with enforced uniqueness within the application's supported in-memory scope. Do not require UUIDs or a global distributed identity service. Customer/product identifiers need domain-appropriate presence; no identifier format is prescribed.
 
-Do not prescribe rounding of every intermediate multiplication versus rounding only exposed monetary components where the task leaves that choice open. Freeze exact expected values for inputs on which reasonable compliant interpretations agree, and record any additional scale-sensitive behavior separately. Extra unit-price precision is not automatically invalid; its treatment must be documented and coherent with the stated two-decimal HALF_UP monetary results.
+For M08 the prompt fixes the discount amount rounding stage. For other calculations follow the documented intermediate precision policy where the prompt leaves it open. Freeze exact expected values for inputs on which reasonable compliant interpretations agree, and record any additional scale-sensitive behavior separately. Extra unit-price precision is not automatically invalid; its treatment must be documented and coherent with the stated two-decimal HALF_UP monetary results.
 
 Approval may occur before or after finalization; payment requires both current approval and finalization. Explicit reviewer approval need only override a requires-review outcome; the specification does not authorize overriding blocked-account rejection. Do not demand revocation when unrelated external account state changes unless the implementation claims that behavior.
 

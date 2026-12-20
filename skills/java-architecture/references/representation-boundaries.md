@@ -6,10 +6,10 @@
   - [Problem](#problem)
   - [Guarantees](#guarantees)
   - [Decision criteria](#decision-criteria)
+  - [Verification](#verification)
 - [Detailed guidance](#detailed-guidance)
   - [Representation separation](#representation-separation)
   - [Boundary mapping](#boundary-mapping)
-  - [Complexity accounting](#complexity-accounting)
 
 ## Essentials
 
@@ -41,6 +41,10 @@ Separate representations allow each concern to establish its own guarantees and 
 - Expose only information required by the receiving concern.
 - Allow representation reuse when contracts genuinely align and independent evolution is not required.
 - Do not introduce redundant representations or dedicated mapper classes solely to satisfy an architectural pattern.
+
+### Verification
+
+Add a storage-only field and vary transport nullability. Check propagation, rejected inputs and accidental disclosure through public contracts.
 
 ## Detailed guidance
 
@@ -137,10 +141,3 @@ static Invoice toDomain(InvoiceEntity entity) {
 Transport components may know transport and domain representations. Persistence components may know persistence and domain representations. Domain components should not depend on transport or persistence representations.
 
 Keep mapping logic local when conversion is simple. Extract dedicated mapping components when complexity, reuse, or testing requirements justify them.
-
-### Complexity accounting
-
-- Eliminated: cross-concern representation coupling and business logic reasoning about unrelated technical constraints.
-- Centralized: representation conversion and boundary-specific adaptation.
-- Displaced: compatibility management and structural transformations to concern boundaries.
-- Introduced: additional types, mapping operations, and potential allocation costs.

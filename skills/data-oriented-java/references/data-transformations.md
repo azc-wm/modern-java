@@ -6,6 +6,7 @@
   - [Problem](#problem)
   - [Guarantees](#guarantees)
   - [Decision criteria](#decision-criteria)
+  - [Verification](#verification)
 - [Detailed guidance](#detailed-guidance)
   - [Coupled computation and execution](#coupled-computation-and-execution)
   - [Explicit data transformations](#explicit-data-transformations)
@@ -18,7 +19,6 @@
   - [Total and partial transformations](#total-and-partial-transformations)
   - [Operation placement](#operation-placement)
   - [Local mutation](#local-mutation)
-  - [Complexity accounting](#complexity-accounting)
 
 ## Essentials
 
@@ -60,6 +60,10 @@ Purity does not imply correctness, totality, or computational efficiency. A repr
 - Prefer direct composition over unnecessary transformation abstractions.
 - Choose operation placement according to semantic responsibility, cohesion, and dependency requirements.
 
+### Verification
+
+Change one input after computing an intermediate result. Reuse only results whose basis remains valid. For denied operations, assert that the governed effect never starts.
+
 ## Detailed guidance
 
 ### Coupled computation and execution
@@ -96,7 +100,7 @@ Compose operations through the guarantees established by their results rather th
 
 #### Sequential composition
 
-When an operation requires a guarantee established by another operation, express that dependency through its input type.
+Use a distinct input type when it removes a meaningful sequencing obligation. A cohesive operation with a local guard can enforce the same prerequisite without exposing intermediate states.
 
 ```java
 DiscountedInvoice applyDiscount(Invoice invoice, Discount discount);
@@ -234,13 +238,6 @@ List<InvoiceLine> taxableLines(Invoice invoice) {
 ```
 
 Local mutation is compatible with pure transformations when it remains confined to the computation and does not compromise the guarantees of its inputs or outputs.
-
-### Complexity accounting
-
-- Eliminated: hidden computational dependencies, observable intermediate mutation, implicit execution protocols, and unnecessary execution context.
-- Centralized: business computations, decisions, and composition invariants.
-- Displaced: external data acquisition, effect execution, and coordination to appropriate boundaries.
-- Introduced: explicit inputs, intermediate representations, compatibility validation, and composition requirements.
 
 Make computations independently understandable without fragmenting cohesive operations unnecessarily.
 

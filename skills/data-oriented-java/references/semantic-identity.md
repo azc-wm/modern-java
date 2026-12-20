@@ -24,6 +24,10 @@ Distinct types establish semantic separation without proving intrinsic or refere
 - Require identity presence when composing domain data that cannot be valid without it.
 - Validate constraints that depend on external state, such as existence, uniqueness, authorization, or provenance, where the required context is available.
 
+### Verification
+
+Try swapping two valid identifiers, then using a correctly typed identifier for a missing or unauthorized entity. Keep primitive values local when substitution is harmless.
+
 ## Detailed guidance
 
 ### Identity representation
@@ -77,10 +81,3 @@ record Invoice(InvoiceId id) {
 The `InvoiceId` constructor rejects a missing UUID; the `Invoice` constructor independently rejects a missing identifier. Neither check proves that an invoice exists or that the UUID came from the correct source.
 
 See [Constrained values](constrained-values.md) for construction-time and contextual validation, and [Optionality](optionality.md) for required presence and meaningful absence.
-
-### Complexity accounting
-
-- Eliminated: accidental identity substitution and redundant validation of established invariants.
-- Centralized: intrinsic identity validation and construction.
-- Displaced: external representation conversion, serialization, and persistence mapping to appropriate boundaries.
-- Introduced: additional types, construction operations, and potential integration configuration.

@@ -6,11 +6,11 @@
   - [Problem](#problem)
   - [Guarantees](#guarantees)
   - [Decision criteria](#decision-criteria)
+  - [Verification](#verification)
 - [Detailed guidance](#detailed-guidance)
   - [Resolving circular dependencies](#resolving-circular-dependencies)
   - [Shared dependencies](#shared-dependencies)
   - [Structural enforcement](#structural-enforcement)
-  - [Complexity accounting](#complexity-accounting)
 
 ## Essentials
 
@@ -41,6 +41,10 @@ These guarantees do not eliminate runtime, semantic, or operational coupling.
 - Extract shared abstractions only when consumers genuinely share semantics and reasons to change.
 - Evaluate indirect dependencies as well as direct dependencies.
 - Enforce architectural dependency rules when language-level restrictions are insufficient.
+
+### Verification
+
+Follow an indirect dependency back to its origin. Recheck runtime coordination after removing a compile-time cycle and name the actual enforcement mechanism.
 
 ## Detailed guidance
 
@@ -105,10 +109,3 @@ Java package visibility restricts accessibility but does not enforce dependency 
 Use architecture tests, build-module dependencies, or Java module boundaries when architectural constraints require stronger enforcement.
 
 Introduce enforcement mechanisms proportionally to the consequences and likelihood of boundary violations.
-
-### Complexity accounting
-
-- Eliminated: prohibited dependencies and unnecessary circular reasoning.
-- Centralized: responsibility for shared contracts and dependency decisions.
-- Displaced: coordination or implementation dependencies to appropriate architectural boundaries.
-- Introduced: potential abstractions, dependency configuration, and architectural verification.

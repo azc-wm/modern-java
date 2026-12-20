@@ -6,7 +6,7 @@ Choose collections by semantics first, access patterns second, and implementatio
 
 - Select collection contracts that directly express required uniqueness, ordering, association, and retrieval semantics.
 - Prefer structural guarantees over repeatedly establishing equivalent guarantees through consumer logic.
-- Expose the least restrictive abstraction that preserves the guarantees required by consumers.
+- Expose the narrowest contract that preserves the guarantees required by consumers.
 - Distinguish validation from normalization: removing duplicates is not equivalent to rejecting them.
 - Distinguish mutable collections, unmodifiable views, and independent snapshots.
 - Select implementations according to dominant access patterns rather than isolated operation costs.

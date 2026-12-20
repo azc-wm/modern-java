@@ -26,6 +26,10 @@ Intrinsic validity can be established during construction and preserved through 
 - Distinguish invalid construction from expected validation failures at external boundaries.
 - Prefer the simplest representation that provides the required guarantees.
 
+### Verification
+
+Exercise boundary values and every supported construction path. Combine individually valid components in an invalid relationship. Change a contextual limit after construction.
+
 ## Detailed guidance
 
 ### Construction guarantees
@@ -85,10 +89,3 @@ A valid Discount may still exceed the maximum discount authorized for a particul
 Do not encode contextual constraints as permanent guarantees of a value unless the required context is part of its representation and remains stable.
 
 Keep construction independent of databases, external services, and mutable system state.
-
-### Complexity accounting
-
-- Eliminated: redundant validation and defensive handling of excluded values.
-- Centralized: intrinsic constraints and construction-time validation.
-- Displaced: external input validation and contextual checks to appropriate boundaries.
-- Introduced: potential dedicated types, construction failures, and representation conversion.

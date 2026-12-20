@@ -30,6 +30,10 @@ Visibility restricts direct access but does not prevent implementation details f
 - Prefer enforceable boundaries over naming conventions.
 - Align architectural access boundaries with mutation authority and invariant responsibility.
 
+### Verification
+
+Inspect signatures and returned objects for alternate mutation routes. Try bypassing a required operation through a repository or mutable entity.
+
 ## Detailed guidance
 
 ### Capability access
@@ -84,12 +88,5 @@ public Optional<Invoice> find(InvoiceId id) { /* ... */ }
 ```
 
 See [Representation boundaries](representation-boundaries.md) for separating persistence data from the representations exposed by application operations.
-
-### Complexity accounting
-
-- Eliminated: dependencies prohibited by visibility restrictions and reasoning about their potential consumers.
-- Centralized: responsibility for internal implementation decisions.
-- Displaced: legitimate external interactions to explicit contracts.
-- Introduced: potential API design and boundary enforcement costs.
 
 Use existing components as public entrypoints when sufficient; restricting access does not require adding a facade or delegation layer.

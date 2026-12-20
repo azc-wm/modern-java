@@ -1,70 +1,31 @@
 ---
 name: java-idioms
-description: >
-  Apply idiomatic Java language features and standard library abstractions to express implementation intent directly and preserve semantic correctness. Use when implementing, reviewing, refactoring, or modernizing Java code involving collections, streams, generics, control flow, pattern matching, equality, functional interfaces, resource management, or standard library APIs. Select abstractions according to their contracts and operational requirements rather than syntactic novelty. Respect the project's Java version and compatibility constraints.
+description: Review or change Java collections and stream pipelines when ordering, duplicates, equality, evaluation, mutation or resource lifetime can change observable behavior.
 ---
 
 # Java Idioms
 
-Idiomatic Java expresses implementation intent through the semantic contracts of the language and its standard library.
+## Engineering constraints
 
-Select abstractions by semantics first, operational requirements second, and implementation details last.
+Preserve required cardinality, encounter order, key equality, null handling, mutability, termination, effects and resource lifetime. Reject invalid duplicates when required. Silent deduplication changes that contract.
 
-Prefer established mechanisms over custom implementation machinery when they provide equivalent guarantees.
+## Design preferences
 
-Use modern Java features when they improve correctness, expressiveness, or reasoning locality.
+Prefer standard contracts and direct control flow. Use a stream for a cohesive transformation and a loop when it makes ordering, recovery or early termination clearer. Keep the existing code when a rewrite adds no useful guarantee or clarity.
 
-The objective is to minimize the distance between intended behavior and its implementation.
+## Decision process
 
-## Core principles
+Identify observable behavior at the call site, compare the proposed mechanism against it and check the project's Java version. Treat collectors, indexes and parallel pipelines as optional techniques with their own costs.
 
-### 1. Select abstractions by semantics
+## Verification obligations
 
-Identify the guarantees required by the operation before selecting language constructs, library abstractions, or implementations.
-
-Prefer abstractions whose contracts directly express the intended behavior rather than reconstructing those guarantees through additional logic.
-
-### 2. Prefer established contracts
-
-Use standard language constructs and library APIs when their semantics satisfy the requirements.
-
-Introduce custom abstractions only when they provide meaningful additional guarantees, capabilities, or domain-specific clarity.
-
-Do not recreate established mechanisms without a concrete reason.
-
-### 3. Preserve semantic correctness
-
-Account for the complete contracts of language features and library APIs, including equality, ordering, mutability, evaluation, failure behavior, and resource lifecycle.
-
-Do not infer guarantees that an abstraction does not establish.
-
-Preserve observable behavior when replacing implementation mechanisms unless a behavioral change is explicitly intended.
-
-### 4. Express control flow directly
-
-Choose control structures that communicate decisions, transformations, termination conditions, and side effects clearly.
-
-Prefer functional or imperative constructs according to the behavior being expressed.
-
-Avoid unnecessary intermediate state, hidden control flow, and excessive composition.
-
-### 5. Minimize implementation complexity
-
-Prefer the simplest implementation that preserves the required behavior and guarantees.
-
-Account for complexity eliminated, introduced, centralized, or displaced by implementation decisions.
-
-Do not equate syntactic compression, newer language features, or greater abstraction with better code.
-
-Prefer semantic expressiveness over syntactic compression.
-
-## Compatibility constraints
-
-- Establish the project's configured Java version before selecting language features or library APIs.
-- Respect existing runtime, build, and integration constraints.
-- Do not introduce preview or incubating features without explicit justification and approval.
-- Do not introduce external dependencies when established language or library mechanisms adequately satisfy the requirements.
+Compare before and after on relevant empty, repeated, unordered, null or aliased inputs. Check required effects under short-circuiting and resource cleanup on failure. Verify mutable keys and equality when changing the representation.
 
 <!-- @include policies/context-acquisition.md -->
 
 <!-- @include policies/context-loading.md -->
+
+## References
+
+- Consult [Collections](references/collections.md) for indexing, uniqueness, order, equality and live views.
+- Consult [Streams](references/streams.md) for lazy evaluation, effects, reductions and resource-backed pipelines.

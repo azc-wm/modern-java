@@ -1,93 +1,39 @@
 ---
 name: java-architecture
-description: >
-  Design, evaluate, implement, and evolve Java software architectures.
-  Apply context-sensitive architectural reasoning to package structure,
-  capability boundaries, encapsulation, dependency direction, and modularity.
-
-  Use when designing new Java applications, organizing packages,
-  establishing architectural boundaries, reviewing structural decisions,
-  evaluating existing architectures, or planning architectural migrations.
-
-  Select architectural approaches according to domain complexity,
-  project scale, quality attributes, and technical constraints rather
-  than applying architectural patterns mechanically.
+description: Design, review or incrementally change Java capability boundaries, package visibility, infrastructure dependencies and cross-capability workflows. Use for structural decisions, migrations and coupling problems.
 ---
 
 # Java Architecture
 
-Design software structures that support the requirements and evolution of the system while minimizing accidental complexity.
+Keep business responsibility, change ownership and dependency direction understandable to consumers.
 
-## Architectural drivers
+## Engineering constraints
 
-Evaluate the factors relevant to the architectural decision:
+- Preserve business invariants and required compatibility throughout a migration. Keep prohibited dependencies and mutation paths inaccessible under the project's boundary rules.
+- Keep execution order, failure handling and consistency obligations with an identifiable owner. Prevent callers from bypassing required decisions through exposed implementation details.
 
-- Domain complexity and business capabilities.
-- Project scale and expected growth.
-- Change patterns and independent evolution.
-- Team structure and coordination requirements.
-- Project lifecycle and maturity.
-- Functional requirements and quality attributes.
-- Technical and integration constraints.
-- Existing architectural limitations.
-- Migration costs, risks, and reversibility.
+## Design preferences
+
+Prefer capability-oriented packages for independently evolving responsibilities, narrow visibility, acyclic dependencies between capabilities and application-owned contracts where direction matters. Flat structures and concrete components can be sufficient.
+
+Vertical slices, ports, adapters, modules and architecture tests are techniques. Introduce them for a specific dependency, visibility or coordination problem. Avoid speculative layers and wholesale migrations.
+
+## Decision process
+
+1. Trace a representative change through callers, business decisions, writes and integrations. Identify who interprets the rules and who can modify the state.
+2. Check which consumers know storage details, which responsibilities change together and which can evolve independently. Use actual change history when available.
+3. Separate three questions. What is hidden? Who owns the dependency contract? What enforces permitted relationships? An interface alone answers none of these reliably.
+4. Choose the smallest reversible change that removes the unwanted knowledge or access. Keep direct calls when justified. Extract coordination when no participating capability owns the workflow.
+
+## Verification obligations
+
+- Trace the same change again. Identify which caller knowledge or access disappeared. Renaming a DAO or moving CRUD behind a facade can leave coupling intact.
+- Inspect public signatures, returned mutable objects, subpackages, indirect dependencies and alternate write paths. Distinguish compiler enforcement, automated checks and conventions.
+- Exercise failure between steps and verify required consistency. Check that a simple use case has gained no unjustified ports, mappings or packages.
 
 <!-- @include policies/context-acquisition.md -->
+
 <!-- @include policies/context-loading.md -->
-
-## Core principles
-
-### 1. Keep architecture proportional
-
-Prefer the simplest architecture that satisfies established requirements and accommodates reasonably foreseeable system evolution.
-
-Defer speculative abstractions, indirection, and infrastructure. Establish boundaries justified by the project's scope, domain, and intended lifecycle, accounting for the coupling and migration costs of introducing them later.
-
-### 2. Organize around business capabilities
-
-Prefer vertical slicing when the project exhibits or is expected to exhibit multiple cohesive business capabilities, substantial domain logic, or independent patterns of evolution.
-
-Keep code that changes together close together.
-
-Allow technical layering for genuinely small, simple, or short-lived applications where stronger capability boundaries provide no meaningful benefit.
-
-### 3. Enforce encapsulation structurally
-
-Keep implementation details inaccessible by default. Expand the public API only for explicit consumer requirements.
-
-Use Java visibility modifiers, package boundaries, and module boundaries where appropriate to enforce encapsulation.
-
-Prefer compiler-enforced boundaries over conventions that depend exclusively on developer discipline.
-
-### 4. Control dependency direction
-
-Make dependencies between capabilities explicit, intentional, and acyclic.
-
-Depend on exposed capabilities rather than their internal technical components.
-
-Keep orchestration separate from the capabilities it coordinates when their interaction represents a distinct business operation.
-
-Avoid introducing shared abstractions solely to eliminate superficial duplication.
-
-### 5. Isolate infrastructure concerns
-
-Keep infrastructure-specific responsibilities separate from business decisions.
-
-Encapsulate persistence, external integrations, transport, and framework-specific implementation details behind meaningful boundaries.
-
-Prevent infrastructure concerns from dictating domain structure and business operation design.
-
-Introduce ports, adapters, and separate representations when they provide concrete benefits in isolation, testability, or independent evolution.
-
-Do not introduce interfaces, delegation layers, or representation mappings solely to conform to an architectural pattern.
-
-### 6. Design for incremental evolution
-
-Strengthen boundaries as domain complexity, coupling, and coordination costs increase.
-
-Prefer structural improvements that can be introduced independently over architectural changes that require simultaneous system-wide adoption.
-
-Preserve existing behavior during architectural migrations and prefer incremental, verifiable changes over comprehensive rewrites.
 
 ## References
 

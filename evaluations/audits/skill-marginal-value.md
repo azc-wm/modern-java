@@ -4,6 +4,8 @@ Audit date: 2026-12-20. Scope: canonical sources under `src/`, generated artifac
 
 This report is analysis only. No skill, policy, distribution, evaluation criterion, or evaluation result was modified.
 
+> Historical assessment of the pre-revision skills. Counts, file paths and recommendations below describe that snapshot. The [current evaluation guide](../README.md) supersedes its proposed rollout. The pilot report records the visible entrypoint read. The published tree lacks the original subject event streams needed to independently confirm reference access.
+
 ## Executive summary
 
 No positive behavioral effect has been demonstrated for any Modern Java skill. `pilot-001` stopped at an environment gate before either subject ran. `pilot-002` completed with 43/44 acceptance scenarios passed for baseline and 37/44 adjudicated for the `data-oriented-java` condition, with coordinator scores of 81.82 and 63.73 respectively. Both authored test suites passed 8/8. This single-pair exploratory result favors baseline on the frozen task, but cannot establish that the skill caused the difference or that the result generalizes. The treatment read only `SKILL.md` (one command, no reference file), so the pilot tests the entrypoint, not any reference.
@@ -570,9 +572,9 @@ These hypotheses cannot be established by inspection alone.
 
 All experiments below are proposed only; this audit does not execute them without approval.
 
-### Experiment A: Complete and inspect the existing pilot-002 comparison
+### Experiment A (completed)
 
-Reuse `evaluations/cases/invoice-processing/` and its frozen pilot-002 manifest. Let the existing evaluation workflow apply the 44 frozen scenarios to both delivered implementations, compute the rubric, and publish per-condition results and a comparative report. Separately record the treatment's skill loading (only `SKILL.md`) and the static code issues observed in this audit (public forged-assessment path, missing retained discount amount, duplicate provider call after confirmation if confirmed by executable probes). This is the cheapest valid comparison and must not change frozen criteria or rerun only one condition. Decision rule: treat it as exploratory entrypoint evidence only; do not generalize to references or the full catalog.
+The [completed pilot](../cases/invoice-processing/runs/pilot-002/report.md) records both conditions. Preserve the frozen evidence and report later probes separately.
 
 ### Experiment B: Baseline vs current vs compressed `data-oriented-java`
 
@@ -604,7 +606,7 @@ After fixing routing/narrowing, test whether `java-idioms` is discovered and whe
 
 ## Prioritized action plan
 
-1. **Snapshot and assess pilot-002 without changing frozen artifacts.** Produce the missing acceptance and rubric results for both delivered conditions; preserve the single-pair limitations and report critical defects separately from scores.
+1. **Completed.** Retain the published pair as an exploratory observation. Do not rescore it with revised criteria.
 2. **Repair repository integrity.** Align source directory names with frontmatter skill names (or adjust composition to use declared names), regenerate or intentionally publish `java-idioms`, add its reference routing, and ensure `python scripts/compose.py --check`, validation, and tests pass. Update stale evaluation index links separately from frozen evidence.
 3. **Apply low-risk compressions first.** Remove repeated `Complexity accounting` sections and redundant/repeated examples, compress entrypoints to core principles + routing + guardrails, and clarify `collections.md:9`. Merge `ownership` into `mutability`, `optionality` into `constrained-values`, and `capability-boundaries` into `package-structure`.
 4. **Run targeted evaluations before deciding on the remaining references.** Use the pilot-002 result as exploratory entrypoint evidence plus the planted-defect probes (Experiment C) and small/multi-capability architecture comparison (Experiment D). Keep only references whose compressed form produces a measurable or well-evidenced behavioral gain.
@@ -615,7 +617,7 @@ After fixing routing/narrowing, test whether `java-idioms` is discovered and whe
 
 - **Empirical evidence is limited to one pair.** `pilot-001` is blocked; `pilot-002` has a completed comparison favoring baseline by acceptance (43/44 vs 37/44 adjudicated) and coordinator score (81.82 vs 63.73). This is exploratory evidence, not a causal or general claim.
 - **Pilot-002 treatment is not a reference test.** Its visible tool usage reads only `SKILL.md`; no reference loading was observed. Entrypoint activation is not reference use, and static inspection of the treatment cannot isolate the skill's causal effect.
-- **Single pair and model variability.** Even after pilot-002 assessment, one baseline and one treatment pair cannot separate stochastic model variation from skill effect. No repeated runs, no counterbalanced order beyond the recorded baseline-then-treatment order, and no blinded qualitative assessment were available. The treatment used roughly 227k input/8.7k output tokens and 180 seconds versus baseline ~112k input/6.2k output tokens and 127 seconds in metadata; this is descriptive only and confounded by task behavior/tool calls (treatment ran an extra `gradle run` and read the skill).
+- **Single pair and model variability.** Even after pilot-002 assessment, one baseline and one treatment pair cannot separate stochastic model variation from skill effect. No repeated runs, no counterbalanced order beyond the recorded baseline-then-treatment order, and no model sampling seed controls were available. The pilot includes a condition-blinded review, with final scoring by an unblinded coordinator. The treatment used roughly 227k input/8.7k output tokens and 180 seconds versus baseline ~112k input/6.2k output tokens and 127 seconds in metadata; this is descriptive only and confounded by task behavior/tool calls (treatment ran an extra `gradle run` and read the skill).
 - **Independent reviewers were general subagents, not Luna agents.** No configured exact `gpt-6-luna` implementation agent was exposed in this environment. Review findings were treated as independent input and reconciled against files and direct measurements.
 - **Token counts are estimates.** `bytes / 4` is not a measured tokenizer. Actual model tokenization and harness overhead (skill catalog, repeated messages, tool output formatting) will differ. Measured words/lines/bytes are exact.
 - **Static code observations and scored outcomes are distinct.** The pilot-002 implementation results are available in its report; additional specific code observations in this audit remain inspection findings unless cited as acceptance failures.

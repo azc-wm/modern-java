@@ -4,6 +4,16 @@ This directory contains case definitions, frozen evaluation criteria, execution 
 
 The EVAL-001 pilot compares one independent `gpt-6-luna` execution with no Modern Java skills against one with only the distributed `data-oriented-java` skill available through native discovery. Availability, activation, and benefit are separate observations. A baseline victory, a tie, a failure to activate, and an infrastructure block are valid findings.
 
+## Choose the evaluation cost
+
+- [L1 review probes](probes/README.md) isolate a decision and include clean controls. Use during iteration.
+- [L2 evolution tasks](evolution.md) introduce a previously undisclosed requirement after implementation.
+- L3 controlled experiments use the protocol below. Keep correctness, defects, preferences, complexity, change propagation and resource use separate. The original runner compares two conditions sequentially. It cannot provide a counterbalanced three-condition trial without a new protocol and launcher.
+
+Run `python evaluations/regressions/check.py` with JDK 21 for fixture compilation, the record copy contract and characterization of archived DOP behavior. The characterization succeeds when the historical defects are reproduced. It does not evaluate a new model.
+
+The live invoice case is revision 2. Use fresh run IDs and new adapters for new comparisons. Historical adapters check only a subset of the revised obligations. Never apply revised success criteria to archived scores. The original subject event streams are absent from this checkout, so telemetry cannot be independently regenerated from it.
+
 ## Define a case
 
 Create `cases/<case>/README.md`, a neutral `prompt.md`, and implementation-independent acceptance scenarios and expected results under `acceptance/`. Document ambiguities without adding business requirements. Use the shared protocol and rubric; change them only for a new experiment, before any implementation is observed.
@@ -15,8 +25,8 @@ Use Python 3.11 or newer. From the repository root:
 ```bash
 python scripts/compose.py --check
 python scripts/validate_skills.py
-python evaluations/scripts/artifacts.py freeze
-python evaluations/scripts/artifacts.py verify
+python evaluations/scripts/artifacts.py freeze --run revision-2-first
+python evaluations/scripts/artifacts.py verify --run revision-2-first
 ```
 
 `freeze` creates a manifest and immutable-by-convention input copies under the pilot's `frozen/` directory, including the complete distributed skill. It refuses to overwrite an existing manifest. `verify` checks both the copies and the current definitions against their recorded SHA-256 values. Hashing is for artifact integrity, not a claim of tamper-proof storage.

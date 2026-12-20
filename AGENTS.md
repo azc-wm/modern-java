@@ -34,6 +34,10 @@ Modern Java is a collection of engineering principles, practical patterns, and a
 - Keep source and distribution resources at matching relative paths so skill-local references remain valid.
 - Follow the restricted frontmatter syntax documented in `README.md`; run `python scripts/compose.py --check` and `python scripts/validate_skills.py` after regeneration.
 
+## Decision guidance
+
+Distinguish contract obligations from overridable design preferences and optional techniques. Give an observable verification for consequential guarantees. Use short references for simple decisions. Keep detailed examples when they demonstrate a failure or trade-off that the short guidance cannot explain. Source folder names must match the published skill name.
+
 ## Knowledge density
 
 - Optimize references for agent reasoning rather than human-oriented exposition.
