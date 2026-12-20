@@ -2,6 +2,18 @@
 
 Engineering principles, practical patterns, and Agent Skills for modern Java development.
 
+## Choosing a skill
+
+- [Data-Oriented Java](skills/data-oriented-java/SKILL.md) covers invariants, domain states, transformations, ownership and effects.
+- [Java Architecture](skills/java-architecture/SKILL.md) covers business boundaries, visibility, dependencies and integration.
+- [Java Idioms](skills/java-idioms/SKILL.md) is experimental and limited to collections and streams.
+
+Constraints express obligations under the applicable contract. Preferences guide choices among correct solutions. Techniques are optional ways of implementing those choices. Verification tests the actual guarantee. In a review, a preference alone does not justify a blocking finding.
+
+For example, an invoice must have current approval before submission. We prefer making eligibility explicit. A restricted transition type or an aggregate guard can both work. Test with a functioning provider and count calls on denied paths.
+
+See the [evaluation guide](evaluations/README.md) for review probes, change tasks and controlled comparisons. The historical pilot provides no evidence of an improvement from these revised skills.
+
 ## Repository architecture
 
 `src/` contains canonical skill sources, including `SKILL.template.md` entrypoints and skill-local resources.
@@ -46,7 +58,7 @@ Pass skill directories as arguments to validate individual skills, for example `
 
 Validation checks required fields, supported optional fields, duplicate and unknown fields, name syntax and directory matching, and description and compatibility length limits against the [Agent Skills specification](https://agentskills.io/specification).
 
-The validator deliberately supports a restricted YAML authoring convention: unindented fields, unambiguous single-line strings, single-quoted strings, JSON-compatible double-quoted strings, folded strings introduced by `>` or `>-` with exactly two spaces of indentation, and `metadata` as a mapping of simple keys to single-line strings indented by two spaces. Names use lowercase ASCII letters, digits, and single hyphens between words. Quote values that could be interpreted as numbers, booleans, or null. Comments, aliases, tags, flow collections, other block scalar styles, and deeper mappings are rejected. This is a repository validator, not a general YAML parser or a complete Agent Skills conformance suite; it does not assess instruction quality or resolve Markdown references.
+The validator deliberately supports a restricted YAML authoring convention: unindented fields, unambiguous single-line strings, single-quoted strings, JSON-compatible double-quoted strings, folded strings introduced by `>` or `>-` with exactly two spaces of indentation, and `metadata` as a mapping of simple keys to single-line strings indented by two spaces. Names use lowercase ASCII letters, digits, and single hyphens between words. Quote values that could be interpreted as numbers, booleans, or null. Comments, aliases, tags, flow collections, other block scalar styles, and deeper mappings are rejected. This is a repository validator, not a general YAML parser or a complete Agent Skills conformance suite; it does not assess instruction quality. The test suite checks direct reference routing and local Markdown links and headings in generated skills.
 
 ## Consumer installation and updates
 
@@ -59,5 +71,7 @@ The Agent Skills format defines a directory layout but does not define one insta
 ## Continuous integration
 
 The `Validate generated skills` workflow checks composition consistency, runs the standard-library tests, and validates generated skills with the local validator on pull requests and pushes. Composition, tests, and validation use only the Python standard library; CI does not download a third-party skill validator or install Python packages.
+
+The Java 21 step runs `python evaluations/regressions/check.py` to compile the probes, test the documented array record and reproduce historic defects. Java is unnecessary for skill installation or composition.
 
 Repository maintainers should configure the workflow's `validate` job as a required status check in the default branch's protection rules.

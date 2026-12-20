@@ -6,11 +6,11 @@
   - [Problem](#problem)
   - [Guarantees](#guarantees)
   - [Decision criteria](#decision-criteria)
+  - [Verification](#verification)
 - [Detailed guidance](#detailed-guidance)
   - [Stability guarantees](#stability-guarantees)
   - [Mutable record components](#mutable-record-components)
   - [Consumer impact](#consumer-impact)
-  - [Complexity accounting](#complexity-accounting)
 
 
 ## Essentials
@@ -49,6 +49,10 @@ Immutability preserves established invariants over time. It does not establish d
 - Prefer the simplest representation that provides the required guarantees without introducing unnecessary copying, abstractions, or mapping layers.
 - Use withers for meaningful value replacement when reconstruction would introduce unnecessary repetition.
 - Prefer domain-specific operations when a change represents a business decision or constrained state transition.
+
+### Verification
+
+Mutate the supplied object, its elements and the returned value independently. Check equality and hash stability across reconstruction when the representation is a value.
 
 ## Detailed guidance
 
@@ -154,10 +158,21 @@ record Document(byte[] content) {
     public byte[] content() {
         return content.clone();
     }
+
+    @Override
+    public boolean equals(Object other) {
+        return other instanceof Document d
+            && java.util.Arrays.equals(content, d.content);
+    }
+
+    @Override
+    public int hashCode() {
+        return java.util.Arrays.hashCode(content);
+    }
 }
 ```
 
-Defensive copying protects the represented bytes but introduces copying costs. Content-based equality and hashing require separate implementation for array components.
+Copying protects the bytes but allocates on construction and access. With generated array equality, reconstructing a document from its accessor would compare two different array identities. Verify the [record copy contract](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Record.html) with `d.equals(new Document(d.content()))` and matching hash codes.
 
 ### Consumer impact
 
@@ -188,13 +203,6 @@ var updated = addLine(invoice, newLine);
 With the transitively immutable representation, `List.copyOf` in the constructor isolates the result from the local accumulator. The previous and updated invoices remain independently observable.
 
 Immutability simplifies comparison, testing, and reasoning about previous values, but does not automatically retain or persist history.
-
-### Complexity accounting
-
-- Eliminated: reasoning about subsequent mutations, repeated defensive copying, and revalidation of invariants preserved by immutable data.
-- Centralized: defensive copying, conversion, and establishment of representation guarantees.
-- Displaced: value replacement, state transition coordination, publication, and integration boundaries.
-- Introduced: potential allocation, copying, memory, and integration costs.
 
 Account only for complexity that the established guarantees actually eliminate. Structural immutability does not eliminate reasoning about mutable elements.
 

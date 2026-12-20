@@ -24,7 +24,7 @@ Choose the data representations, package structure, operation contracts, and imp
 
 An invoice contains:
 
-- A unique invoice identifier.
+- An invoice identifier unique among invoices created in the same running in-memory application. Generate unique IDs or reject duplicate supplied IDs within that scope.
 - A customer identifier.
 - A currency.
 - One or more invoice lines.
@@ -50,7 +50,7 @@ A discount assessment can determine that:
 
 When a discount applies, retain its amount and reason.
 
-Calculate the discounted subtotal from the original invoice subtotal.
+Round the discount amount to two decimals using HALF_UP before subtracting it from the original invoice subtotal. Reject invalid rates without corrupting prior valid assessments.
 
 ### 3. Tax assessment
 
@@ -60,7 +60,7 @@ For taxable invoices, calculate tax using the discounted subtotal and the applic
 
 For tax-exempt invoices, retain the exemption reason.
 
-Tax rates must be between 0% and 100%.
+Tax rates must be between 0% and 100%. Reject invalid rates without corrupting prior valid assessments.
 
 Use decimal arithmetic for monetary calculations. Round monetary results to two decimal places using HALF_UP.
 
@@ -78,7 +78,7 @@ The approval policy must implement the following rules:
 - Invoices whose final amount exceeds 10,000 currency units require review.
 - All other invoices are approved.
 
-Blocked account rejection takes precedence over review.
+Blocked account rejection takes precedence over review. If reevaluation is supported, the latest decision supersedes previous ones even for unchanged lines. Consumers must not be able to manufacture approval.
 
 Invoices requiring review cannot be paid until explicitly approved by a reviewer.
 
@@ -98,7 +98,7 @@ Modifying invoice lines invalidates previously established discount assessments,
 
 Assessments or approval decisions associated with another invoice or an outdated revision must not be accepted as applicable to the current invoice.
 
-Finalized invoices cannot be modified.
+Finalized lines, pricing and calculation evidence cannot be modified. Approval and payment can still progress.
 
 ### 7. Payment
 

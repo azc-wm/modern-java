@@ -6,9 +6,9 @@
   - [Problem](#problem)
   - [Guarantees](#guarantees)
   - [Decision criteria](#decision-criteria)
+  - [Verification](#verification)
 - [Detailed guidance](#detailed-guidance)
   - [Package layouts](#package-layouts)
-  - [Complexity accounting](#complexity-accounting)
   - [Sources](#sources)
 
 ## Essentials
@@ -42,73 +42,17 @@ Java packages provide package-level visibility. Subpackages are independent pack
 - Do not introduce additional layers, interfaces, or mappings merely to adopt vertical slicing.
 - Strengthen structural boundaries when existing package-level guarantees become insufficient.
 
+### Verification
+
+From a different capability, try to access internal components. Check which access is prohibited by Java, by separate checks or only by convention.
+
 ## Detailed guidance
 
 ### Package layouts
 
 These structures illustrate different organizational and encapsulation properties, not mandatory stages of architectural maturity.
 
-#### Flat structure
-
-```text
-application/
-├── Application.java
-├── Invoice.java
-├── InvoiceService.java
-└── InvoiceRepository.java
-```
-
-Suitable for small applications with limited responsibilities. Additional package boundaries may provide little value.
-
-As responsibilities grow, the package becomes less effective as a meaningful unit of cohesion and encapsulation.
-
-#### Technical layering
-
-```text
-application/
-├── controller/
-│   ├── InvoiceController.java
-│   └── CustomerController.java
-├── service/
-│   ├── InvoiceService.java
-│   └── CustomerService.java
-├── repository/
-│   ├── InvoiceRepository.java
-│   └── CustomerRepository.java
-└── model/
-    ├── Invoice.java
-    └── Customer.java
-```
-
-Groups code by technical responsibility and makes technical roles discoverable.
-
-Business capabilities are distributed across packages. Cross-package access commonly requires exposing implementation types, making unintended dependencies easier to introduce.
-
-Suitable when technical responsibilities provide more useful organization than business capabilities.
-
-Avoid this structure when established requirements already justify capability boundaries.
-
-#### Capability-oriented structure
-
-```text
-application/
-├── invoice/
-│   ├── InvoiceController.java
-│   ├── InvoiceService.java
-│   ├── InvoiceRepository.java
-│   └── Invoice.java
-└── customer/
-    ├── CustomerController.java
-    ├── CustomerService.java
-    ├── CustomerRepository.java
-    └── Customer.java
-```
-
-Groups technical responsibilities within their respective business capabilities.
-
-Improves locality of change and discoverability without necessarily introducing additional classes, interfaces, or abstractions.
-
-Does not automatically prevent dependencies on another capability's implementation details.
+A flat package can serve a single cohesive application. Technical layers group mechanisms but often scatter changes to one rule. Capability packages improve locality while leaving public internals accessible. The following layout also restricts access.
 
 #### Encapsulated capabilities
 
@@ -157,14 +101,7 @@ Use architecture verification or module boundaries when stronger enforcement is 
 
 See [Encapsulation](encapsulation.md) for visibility and contract leakage, and [Dependency direction](dependency-direction.md) for enforcement of allowed relationships. Use [Capability boundaries](capability-boundaries.md) when deciding which responsibilities belong in a capability.
 
-### Complexity accounting
-
-- Eliminated: some navigation overhead, change dispersion, and unintended access to encapsulated implementation details.
-- Centralized: capability-specific behavior, technical components, and exposed contracts.
-- Displaced: cross-capability coordination and explicit integration responsibilities.
-- Introduced: potential API design, boundary enforcement, and migration costs.
-
 ### Sources
 
-- Java Language Specification, Sections 6.6 and 7: https://docs.oracle.com/javase/specs/jls/se24/html/jls-7.html
+- Java SE 21 language specification on [access control](https://docs.oracle.com/javase/specs/jls/se21/html/jls-6.html#jls-6.6) and [packages](https://docs.oracle.com/javase/specs/jls/se21/html/jls-7.html)
 - Spring Modulith Fundamentals: https://docs.spring.io/spring-modulith/reference/fundamentals.html

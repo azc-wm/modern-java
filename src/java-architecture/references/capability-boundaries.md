@@ -20,6 +20,10 @@ Deriving architectural boundaries directly from database schemas, entities, or t
 - Avoid fragmentation that requires frequent cross-boundary access to implementation details.
 - Prefer coarse-grained boundaries when domain understanding is incomplete. Refine them as evidence emerges.
 
+### Verification
+
+Trace a rule change across consumers. Check which capability can enforce it alone and whether splitting responsibilities would require sharing internals.
+
 ## Detailed guidance
 
 ### Structural alternatives
@@ -72,13 +76,6 @@ Indicators that responsibilities justify separation:
 - Limited knowledge of each other's internal state.
 
 Treat these indicators as evidence, not absolute rules. Shared transactions or frequent interaction alone do not imply that capabilities belong together.
-
-### Complexity accounting
-
-- Eliminated: unnecessary coordination between artificially separated responsibilities.
-- Centralized: cohesive business rules and lifecycle management.
-- Displaced: legitimate cross-capability interactions to explicit contracts.
-- Introduced: boundary design and potential restructuring costs.
 
 ### Recursive decomposition
 

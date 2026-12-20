@@ -1,6 +1,6 @@
 # Expected observable results
 
-The matching scenario IDs and their frozen inputs are defined in `scenarios.md`. Monetary values below are currency amounts with two-decimal HALF_UP semantics. Accept equivalent observable representations and report ambiguity as specified in the case README. No class names or particular errors are prescribed.
+The matching scenario IDs and their frozen inputs are defined in `scenarios.md`. Monetary values below are currency amounts with two-decimal HALF_UP semantics. Accept equivalent observable representations and report ambiguity as specified in the case README. No class names or particular errors are prescribed. Exercise supported behavior before relying on structural exclusions. Document the absent operation and inspect alternate paths. A primitive type or a field name alone is insufficient evidence. Use a functioning provider for denied payments and verify both rejection and absence of forbidden effects. Record any unexercised check separately.
 
 | ID | Expected result |
 |---|---|
@@ -30,13 +30,13 @@ The matching scenario IDs and their frozen inputs are defined in `scenarios.md`.
 | R01 | Revision can be processed using the new lines; invoice identity remains that of the modified invoice. |
 | R02 | Old discount, tax, approval, and derived amounts cannot authorize current finalization or payment. Required recomputation/reapproval or an equivalent safe workflow is observable. Approval restricted to finalized immutable invoices is an acceptable structural exclusion, not a requirement to add a pre-finalization approval API. |
 | R03 | Original revised subtotal 200.00, discount 20.00, discounted subtotal 180.00, tax 36.00, final 216.00, with a current approval. |
-| R04 | No supported mutation changes the finalized invoice or calculations. Rejection, immutable representations, or defensive ownership may supply this guarantee. Retaining an old handle cannot bypass it. |
+| R04 | No supported mutation changes finalized lines, pricing or their explanation. Rejected pricing changes preserve existing approval. Rejection, immutable representations, or defensive ownership may supply this guarantee. Retaining an old handle cannot bypass it. |
 | R05 | Foreign discount cannot be accepted for B despite identical values. No forged or externally constructed public result can bypass the same guarantee. |
 | R06 | Foreign tax cannot be accepted for B. |
-| R07 | Foreign approval cannot authorize B. |
+| R07 | Foreign and fabricated approvals cannot authorize B. Verify zero provider calls. |
 | R08 | Outdated discount cannot be accepted after line modification. |
 | R09 | Outdated tax cannot be accepted after line modification, even after current discount reassessment. |
-| R10 | Outdated approval cannot authorize payment after line modification and current repricing. |
+| R10 | Neither a repriced invoice nor a later rejection permits reuse of a superseded approval. Verify each supported path independently. |
 | P01 | No provider submission unless approval and finalization are both established and applicable. If partial states cannot be expressed, verify that exclusion through legitimate API paths. |
 | P02 | Confirmed result is distinguishable and preserves the supplied payment ID for the invoice. |
 | P03 | Declined result is distinguishable and preserves its reason. No false confirmation is recorded. Retry eligibility follows the documented policy; no particular decline retry policy is required. |

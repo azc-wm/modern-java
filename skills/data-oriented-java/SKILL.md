@@ -1,85 +1,52 @@
 ---
 name: data-oriented-java
-description: >
-  Apply data-oriented programming principles to Java
-  software design, implementation, review and refactoring.
-  Reduce accidental complexity through precise data
-  representations, explicit invariants, immutable data,
-  algebraic data types, and the separation of data
-  from operations.
-
-  Use when modeling domain concepts, representing
-  identities and states, designing data transformations,
-  implementing business logic, or evaluating complexity
-  caused by existing data representations.
-
-  Evaluate guarantees, trade-offs and integration costs
-  rather than applying patterns mechanically.
+description: Design, implement, review or evolve Java domain values, states, transformations and business outcomes. Use when correctness depends on representation, ownership, validation, provenance or operation order.
 ---
+
 # Data-Oriented Java
 
-Data-oriented programming is an approach to software design that organizes programs around the data they manage, rather than the behavior that manipulates it.
+Model domain distinctions faithfully and minimize the knowledge a caller needs to preserve them.
 
-Treat data as meaningful values, independent of the operations performed on them.
+## Engineering constraints
 
-Model the domain through precise, transparent and immutable representations. Let the meaning and structure of data guide the design of the program.
+- Preserve required invariants across construction, composition, mutation and deserialization. Check contextual rules where the current facts and authority are available.
+- Keep evidence of a decision distinct from a request or description. Prevent bypass through public construction, import or reuse when the operation requires trusted evidence.
+- Enforce prerequisites before the first effect they govern. Preserve outcome distinctions that change recovery or retry behavior.
 
-Use the type system to express semantics, preserve invariants and make illegal states unrepresentable.
+## Design preferences
 
-Separate data from operations while using object orientation where encapsulation, identity, state management or side effects require it.
+Prefer transparent immutable values, distinct identities when substitution matters, and structural exclusions when practical. Separate independent computations from effects. Keep cohesive operations with the owner of the invariant, including mutable aggregates where appropriate.
 
-The objective is to reduce accidental complexity and improve correctness, readability and maintainability through better data modeling.
+Records, sealed alternatives and staged types are techniques. Choose the simplest contract that meets the requirements, including integration and caller costs. A runtime guard can be sufficient.
 
-Prefer transparent representations whose relevant structure and contents are explicit and inspectable. Avoid hiding data behind behavioral abstractions without a concrete need for encapsulation.
+## Decision process
 
-## Core principles
+1. Trace one affected operation from input to observable result. Identify its valid inputs, forbidden combinations and externally visible effects.
+2. Locate who establishes each guarantee, which inputs it depends on and what invalidates it. Check construction and transition paths before adding types.
+3. Choose a representation and a place to enforce each rule. Compare the obligations removed with any new mapping, coordination or public construction paths.
 
-### 1. Model data faithfully
+## Verification obligations
 
-Represent the meaning and structure of the domain. Preserve relevant distinctions between concepts, even when they share the same underlying representation.
+- For imported or reused decisions, check identity, issuer, calculation basis and freshness separately. Try a fabricated result and an authentic result superseded without an entity revision change.
+- For snapshots, mutate retained inputs and returned values, including mutable elements. Verify equality when value semantics matter.
+- For prohibited operations, provide a working collaborator and assert zero forbidden effects as well as the intended rejection. Check the positive path too.
+- After an ambiguous outcome, verify what happened before allowing repetition. Check state and external observations after failure.
 
-### 2. Make data immutable and transparent
+## Project constraints
 
-Prefer immutable representations for data that describes values, facts, intentions, or snapshots.
+Inspect the affected callers, tests and build configuration first. Respect the configured Java release, framework contracts and dependency policy. Obtain approval before introducing preview or incubating features. Preserve observable behavior outside the requested change.
 
-Represent changes to values as new values rather than modifications to existing ones.
+Distinguish requirements from assumptions. Ask a focused question only when missing evidence would materially change the solution. Document consequential assumptions. Keep investigation and verification proportional to risk.
 
-Distinguish data from stateful components that manage identity, lifecycle, resources, or evolving state.
+## Using references
 
-Allow mutation when it serves a legitimate purpose, but constrain it through explicit ownership, encapsulation, and well-defined state transitions.
+Apply the checks relevant to the change. Follow the links below when a trigger applies, starting with Essentials where present. Read detailed examples only to resolve a decision or uncertainty. Short references can be read in full.
 
-Prevent mutable implementation details from compromising the guarantees of exposed data.
+In reviews, distinguish contract violations from design preferences. Give a concrete trigger, observable consequence and location for each defect. In implementation, test the affected behavior and report any unverified guarantees. Avoid unrelated rewrites.
 
-### 3. Make illegal states unrepresentable
+## Review evidence
 
-Encode domain invariants in the type system whenever practical. Validate external data at system boundaries and preserve established guarantees internally.
-
-### 4. Separate data from operations
-
-Keep data independent of the operations that consume, transform, and interpret it.
-
-Prefer pure transformations where practical and make side effects explicit.
-
-### 5. Minimize total complexity
-
-Prefer the simplest representation that provides the guarantees required by the domain.
-
-Account for complexity eliminated, introduced, centralized, or displaced by each design decision.
-
-Evaluate additional types by the domain distinctions they make explicit and the invalid possibilities they eliminate. Type count alone does not measure complexity.
-
-Compose independent dimensions rather than enumerating their combinations unnecessarily.
-
-## Progressive disclosure
-
-Load knowledge proportionally to the scope and complexity of the current task.
-
-- Consult only references relevant to the problem being addressed.
-- Read the `Essentials` section of each selected reference first, using partial file reads when available.
-- Expand into `Detailed guidance` only when additional examples, reasoning, guarantees, or trade-off analysis are required.
-- Use the table of contents to identify relevant detailed sections without loading unrelated content.
-- If partial file reads are unavailable, read the complete relevant reference.
-- Do not omit necessary information solely to reduce context consumption.
+Before reporting a defect, give a counterexample reachable through the supported API under the declared types and project constraints. Label unresolved risks separately. Check guarantees already supplied by Java, the library and the implementation before adding validation or copies. Keep a sufficient solution intact. A review can legitimately have no findings.
 
 ## References
 

@@ -27,6 +27,10 @@ These guarantees are independent. An interface alone does not establish architec
 - Assemble implementations at composition boundaries.
 - Avoid abstractions that introduce no additional guarantees.
 
+### Verification
+
+Change a provider field or failure code. Identify every business consumer that must change and check whether it needs provider-specific knowledge.
+
 ## Detailed guidance
 
 ### Isolation mechanisms
@@ -84,10 +88,3 @@ Inverts the dependency by making the contract application-owned. A single implem
 - Outbound adapter: implements that capability using external infrastructure.
 
 A port does not necessarily require a Java interface. An adapter must bridge a meaningful boundary rather than merely introduce delegation.
-
-### Complexity accounting
-
-- Eliminated: direct coupling to isolated infrastructure mechanisms.
-- Centralized: technical interactions and adaptation.
-- Displaced: dependency composition and contract translation.
-- Introduced: potential interfaces, adapters, configuration, and contract testing.

@@ -6,6 +6,7 @@
   - [Problem](#problem)
   - [Guarantees](#guarantees)
   - [Decision criteria](#decision-criteria)
+  - [Verification](#verification)
 - [Detailed guidance](#detailed-guidance)
   - [Product types](#product-types)
   - [Sum types](#sum-types)
@@ -15,7 +16,6 @@
     - [Relational invariants](#relational-invariants)
   - [Heterogeneous operation outcomes](#heterogeneous-operation-outcomes)
   - [Consuming alternatives](#consuming-alternatives)
-  - [Complexity accounting](#complexity-accounting)
 
 ## Essentials
 
@@ -53,6 +53,10 @@ Java records and sealed hierarchies support these representations but do not aut
 - Allow subsequent operations to require specific variants or compositions when their guarantees are necessary.
 - Prefer exhaustive pattern matching without catch-all branches when handling closed domain alternatives.
 - Avoid abstractions that conceal control flow without reducing reasoning complexity.
+
+### Verification
+
+Try incompatible products and empty or singleton inputs to multiple-match variants. Check how a new alternative reaches all consumers. Avoid multiplying independent dimensions into a hierarchy.
 
 ## Detailed guidance
 
@@ -248,12 +252,5 @@ The operation receives a representation that already guarantees the required can
 Java overload resolution uses static types. Overloading handlers does not remove the need to narrow the result to its concrete alternative.
 
 Distinguish eliminating semantic interpretation from eliminating control flow. Keep branching visible when it improves reasoning locality.
-
-### Complexity accounting
-
-- Eliminated: invalid field combinations, repeated semantic interpretation, redundant variant-specific validation, and unnecessary combinatorial type enumeration.
-- Centralized: outcome classification, variant-specific invariants, and relational invariants.
-- Displaced: representation conversion and explicit alternative handling to appropriate boundaries.
-- Introduced: additional types, composition requirements, exhaustive handling requirements, and potential integration costs.
 
 Prefer representations that make domain distinctions explicit while preserving their natural compositional structure.

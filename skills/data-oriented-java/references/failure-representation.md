@@ -6,6 +6,7 @@
   - [Problem](#problem)
   - [Guarantees](#guarantees)
   - [Decision criteria](#decision-criteria)
+  - [Verification](#verification)
 - [Detailed guidance](#detailed-guidance)
   - [Implicit failure representation](#implicit-failure-representation)
   - [Domain-specific outcomes](#domain-specific-outcomes)
@@ -14,7 +15,6 @@
   - [Failure propagation](#failure-propagation)
   - [Generic result abstractions](#generic-result-abstractions)
   - [Failure translation](#failure-translation)
-  - [Complexity accounting](#complexity-accounting)
 
 ## Essentials
 
@@ -48,6 +48,10 @@ Neither typed outcomes nor exceptions automatically establish recoverability, tr
 - Introduce generic result abstractions only when common composition or propagation requirements justify them.
 - Avoid exposing implementation-specific failures through unrelated domain contracts.
 - Prefer the simplest failure representation that preserves the required meaning and guarantees.
+
+### Verification
+
+Simulate rejection, definite failure and lost confirmation separately. Check the resulting state, permitted next operation and external call count.
 
 ## Detailed guidance
 
@@ -178,12 +182,5 @@ Do not translate unrelated technical failures into domain rejections merely to m
 Preserve diagnostic causes and relevant context without exposing technical implementation details through domain or external contracts.
 
 Translate failure meaning rather than merely replacing its representation.
-
-### Complexity accounting
-
-- Eliminated: ambiguous failure signals, repeated failure classification, and unnecessary interpretation of unsuccessful outcomes.
-- Centralized: outcome classification, failure translation, and recovery decisions.
-- Displaced: technical diagnosis and execution recovery to responsible boundaries.
-- Introduced: additional outcome types, explicit handling requirements, exception contracts, and potentially composition abstractions.
 
 Represent failures according to their meaning and the decisions they enable.

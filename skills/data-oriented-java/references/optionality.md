@@ -29,19 +29,13 @@ Java reference types remain nullable unless additional constraints or tooling es
 - Convert external nullability into appropriate domain representations at system boundaries.
 - Account for serialization, persistence, and framework constraints without unnecessarily weakening domain guarantees.
 
+### Verification
+
+Compare absent, unknown, invalid and empty inputs. Preserve distinctions that change a consumer decision and collapse only equivalent outcomes.
+
 ## Detailed guidance
 
 ### Presence and absence
-
-#### Implicit optionality
-
-```java
-record Customer(CustomerId id, Email secondaryEmail) {}
-```
-
-The representation does not communicate whether secondaryEmail is required or whether null represents legitimate absence.
-
-#### Explicit optionality
 
 ```java
 record Customer(CustomerId id, Optional<Email> secondaryEmail) {
@@ -82,10 +76,3 @@ Prefer an empty collection when the domain represents zero elements.
 Distinguish an empty collection from unavailable or unknown collection contents when consumers require that distinction.
 
 Do not introduce Optional around collections solely to represent emptiness.
-
-### Complexity accounting
-
-- Eliminated: ambiguous null handling, sentinel interpretation, and redundant presence checks for required values.
-- Centralized: presence guarantees and absence semantics.
-- Displaced: external null handling and representation conversion to system boundaries.
-- Introduced: potential wrapper types, explicit alternative handling, and integration costs.

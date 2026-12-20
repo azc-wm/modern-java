@@ -20,6 +20,10 @@ Consumers must understand implicit interactions, side effects, and execution ord
 - Avoid introducing events, asynchronous messaging, or workflow engines solely to eliminate direct dependencies.
 - Introduce orchestration abstractions only when coordination complexity justifies them.
 
+### Verification
+
+Fail each external step in turn. Verify which writes and calls already occurred, what is safe to repeat and who owns recovery.
+
 ## Detailed guidance
 
 ### Structural alternatives
@@ -76,9 +80,5 @@ When operations span multiple state changes, establish the required transaction,
 
 Use synchronous composition when sufficient. Introduce asynchronous coordination or compensation only when required by the execution model.
 
-### Complexity accounting
 
-- Eliminated: unnecessary cross-capability knowledge and scattered workflow coordination.
-- Centralized: execution order, workflow decisions, and failure handling.
-- Displaced: cross-capability coordination from individual capabilities to the responsible use case.
-- Introduced: potential orchestration components and explicit consistency management.
+A workflow that calls `PurchaseOrders.findById` and reconstructs eligibility from persistence flags still owns purchasing knowledge. If purchasing owns that policy, ask it for the decision and the facts the workflow needs. Test a policy change without changing the caller.
