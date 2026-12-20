@@ -43,6 +43,10 @@ Apply the checks relevant to the change. Follow the links below when a trigger a
 
 In reviews, distinguish contract violations from design preferences. Give a concrete trigger, observable consequence and location for each defect. In implementation, test the affected behavior and report any unverified guarantees. Avoid unrelated rewrites.
 
+## Review evidence
+
+Before reporting a defect, give a counterexample reachable through the supported API under the declared types and project constraints. Label unresolved risks separately. Check guarantees already supplied by Java, the library and the implementation before adding validation or copies. Keep a sufficient solution intact. A review can legitimately have no findings.
+
 ## References
 
 - Consult [Capability boundaries](references/capability-boundaries.md) when assigning business responsibilities, assessing cohesion, or decomposing capabilities.

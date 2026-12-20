@@ -28,7 +28,8 @@ def main():
                 continue
             for name in ("Example.java", "prompt.md", "expectations.md"):
                 assert (folder / name).read_text().strip(), folder
-            source = base / f"Fixture{i}.java"
+            source = base / f"fixture{i}" / "Example.java"
+            source.parent.mkdir()
             source.write_text(f"package fixture{i};\n" + (folder / "Example.java").read_text())
             sources.append(source)
         if not sources:
